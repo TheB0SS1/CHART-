@@ -1,0 +1,2126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PERIODONTAL CHART — COMPLETE EXPLANATION</title>
+  <!-- Google Fonts: Inter for English Medical Terms & Cairo for Smooth Egyptian Arabic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0D2140',
+            tealbrand: '#0D9488',
+            emeraldcard: '#ECFDF5',
+            rosecard: '#FFF1F2'
+          },
+          fontFamily: {
+            sans: ['Inter', 'Cairo', 'sans-serif'],
+            arabic: ['Cairo', 'Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Custom Scrollbar & Smooth Transitions */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(13, 148, 136, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(13, 148, 136, 0.65);
+    }
+    .ar-text {
+      font-family: 'Cairo', 'Inter', sans-serif;
+    }
+    .en-text {
+      font-family: 'Inter', sans-serif;
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 10px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #10b981 0%, #f59e0b 50%, #e11d48 100%);
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -6px;
+      background-color: #0D2140;
+      border: 3px solid #ffffff;
+      height: 22px;
+      width: 22px;
+      border-radius: 9999px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 dark:bg-[#0B1120] dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col">
+
+  <!-- =====================================================================
+       1. STICKY TOP HEADER
+  ====================================================================== -->
+  <header dir="ltr" class="sticky top-0 z-40 bg-[#0D2140] text-white border-b border-white/10 shadow-md">
+    <div class="max-w-[1600px] mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <!-- Brand & Mobile Sidebar Button -->
+      <div class="flex items-center gap-3">
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Curriculum Sidebar"
+          class="lg:hidden p-2 rounded-xl bg-white/10 hover:bg-white/20 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <div id="brandHomeBtn" class="cursor-pointer flex items-center gap-3">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-[#0D9488] flex items-center justify-center shadow-inner shrink-0">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-xs sm:text-sm md:text-base font-extrabold tracking-tight leading-tight en-text">
+              PERIODONTAL CHART — COMPLETE EXPLANATION
+            </h1>
+            <p class="text-[10px] sm:text-xs text-teal-300 font-medium hidden sm:block en-text">
+              Arabic–English Clinical Guide • Structured Chart Documentation • Practical Examination Videos
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search Bar & Quick Actions -->
+      <div class="flex items-center gap-2 sm:gap-3 flex-1 sm:flex-initial justify-end min-w-[200px] sm:min-w-[340px]">
+        <!-- Instant Search -->
+        <div class="relative flex-1 sm:w-64 md:w-80">
+          <div class="relative flex items-center">
+            <svg class="w-4 h-4 text-slate-300 absolute left-3 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z" />
+            </svg>
+            <input id="searchInput" type="text" placeholder="Search 62 steps (e.g. TMJ, FDI, Onset)..."
+              class="w-full pl-9 pr-8 py-1.5 sm:py-2 rounded-xl bg-white/10 border border-white/15 text-xs sm:text-sm text-white placeholder-slate-300 focus:outline-none focus:bg-white/15 focus:border-[#0D9488] transition" />
+            <button id="clearSearchBtn" type="button" class="hidden absolute right-2.5 text-slate-300 hover:text-white">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+          <!-- Dropdown -->
+          <div id="searchResultsBox" class="hidden absolute right-0 left-0 mt-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#1E293B] text-slate-900 dark:text-slate-100 shadow-2xl max-h-80 overflow-y-auto z-50"></div>
+        </div>
+
+        <!-- Video Library Quick Button -->
+        <button id="headerVideoLibBtn" type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-xl text-xs font-bold bg-[#0D9488] hover:bg-teal-600 text-white transition shrink-0 shadow-sm">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span class="hidden md:inline">Video Library</span>
+        </button>
+
+        <!-- Dark Mode Toggle -->
+        <button id="darkModeBtn" type="button" aria-label="Toggle Dark Mode"
+          class="p-2 rounded-xl bg-white/10 hover:bg-white/20 transition shrink-0">
+          <svg id="sunIcon" class="hidden w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg id="moonIcon" class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. MAIN WORKSPACE CONTAINER (SIDEBAR + STEP WORKSPACE)
+  ====================================================================== -->
+  <div class="max-w-[1600px] w-full mx-auto flex-1 flex relative">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="mobileBackdrop" class="hidden fixed inset-0 bg-black/50 z-30 lg:hidden"></div>
+
+    <!-- 11-Part Collapsible Stepper Sidebar -->
+    <aside id="sidebarDrawer" dir="ltr"
+      class="fixed lg:sticky top-[61px] sm:top-[65px] left-0 z-30 h-[calc(100vh-61px)] sm:h-[calc(100vh-65px)] w-80 shrink-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827] flex flex-col -translate-x-full lg:translate-x-0 transition-transform duration-200">
+      <!-- Progress Bar Header -->
+      <div class="p-4 border-b border-slate-200 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-900/60 space-y-2">
+        <div class="flex items-center justify-between text-xs font-bold">
+          <span class="uppercase tracking-wider text-slate-600 dark:text-slate-300">Clinical Progress</span>
+          <span id="progressText" class="text-[#0D9488] font-extrabold">1 / 62 Steps (2%)</span>
+        </div>
+        <div class="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+          <div id="progressBarFill" class="h-full bg-[#0D9488] transition-all duration-300" style="width: 2%"></div>
+        </div>
+      </div>
+
+      <!-- Parts Accordion Container -->
+      <div id="sidebarPartsList" class="flex-1 overflow-y-auto p-3 space-y-2"></div>
+    </aside>
+
+    <!-- Main Step-by-Step Content Area -->
+    <main class="flex-1 min-w-0 px-4 sm:px-8 lg:px-12 py-6 sm:py-8 max-w-5xl mx-auto">
+      <!-- Top Step Meta & Quick Jump -->
+      <div dir="ltr" class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <div class="flex flex-wrap items-center gap-2">
+          <span id="currentPartBadge" class="px-3 py-1 rounded-full bg-[#0D2140] text-white text-xs font-extrabold tracking-wide">
+            PART 1 — PATIENT INFORMATION
+          </span>
+          <span id="currentStepBadge" class="px-3 py-1 rounded-full bg-[#0D9488]/15 text-[#0D9488] dark:text-teal-300 text-xs font-bold">
+            Step 1 of 62
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2 text-xs">
+          <label for="stepSelectDropdown" class="font-semibold text-slate-600 dark:text-slate-300">Jump to:</label>
+          <select id="stepSelectDropdown"
+            class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#1E293B] text-slate-800 dark:text-white px-2.5 py-1.5 font-semibold max-w-[230px] sm:max-w-xs focus:outline-none focus:ring-2 focus:ring-[#0D9488]">
+          </select>
+        </div>
+      </div>
+
+      <!-- Active Step Card -->
+      <article id="stepContentCard"
+        class="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#1E293B] shadow-sm p-5 sm:p-8 space-y-6 transition-colors">
+      </article>
+
+      <!-- Bottom Previous / Next Navigation -->
+      <nav dir="ltr" class="mt-6 flex items-center justify-between gap-3 pt-2 pb-10">
+        <button id="prevStepBtn" type="button"
+          class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-bold text-xs sm:text-sm border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#1E293B] text-[#0D2140] dark:text-white hover:border-[#0D9488] transition shadow-sm disabled:opacity-40 disabled:cursor-not-allowed">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span>Previous Step</span>
+        </button>
+
+        <div class="hidden sm:flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400">
+          <span>Use</span>
+          <kbd class="px-2 py-0.5 rounded border border-slate-300 dark:border-slate-700 font-mono">←</kbd>
+          <kbd class="px-2 py-0.5 rounded border border-slate-300 dark:border-slate-700 font-mono">→</kbd>
+          <span>keys to navigate</span>
+        </div>
+
+        <button id="nextStepBtn" type="button"
+          class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-bold text-xs sm:text-sm bg-[#0D9488] hover:bg-teal-700 text-white transition shadow-md disabled:opacity-40 disabled:cursor-not-allowed">
+          <span>Next Step</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+      </nav>
+    </main>
+  </div>
+
+  <!-- =====================================================================
+       3. IN-APP YOUTUBE VIDEO PLAYER MODAL
+  ====================================================================== -->
+  <div id="videoModal" dir="ltr"
+    class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6">
+    <div id="videoModalDialog"
+      class="w-full max-w-4xl rounded-2xl bg-[#0D2140] text-white border border-white/15 overflow-hidden shadow-2xl">
+      <!-- Modal Header -->
+      <div class="px-4 sm:px-6 py-3.5 flex items-center justify-between gap-3 border-b border-white/10">
+        <div class="min-w-0">
+          <div id="modalVideoCategory" class="text-[11px] font-bold text-teal-300 uppercase truncate"></div>
+          <h3 id="modalVideoTitle" class="font-bold text-sm sm:text-base truncate"></h3>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a id="modalYoutubeExternalLink" href="#" target="_blank" rel="noopener noreferrer"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#0D9488] hover:bg-teal-600 text-xs font-bold transition">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+            <span>Open on YouTube</span>
+          </a>
+          <button id="closeVideoModalBtn" type="button" aria-label="Close Video Player"
+            class="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive 16:9 YouTube Iframe Container -->
+      <div class="aspect-video w-full bg-black relative">
+        <iframe id="youtubePlayerIframe" class="w-full h-full border-0" src=""
+          title="Clinical Examination Video"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       4. VANILLA JAVASCRIPT APPLICATION LOGIC & COMPLETE 62-STEP CURRICULUM
+  ====================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // A. CLINICAL EXAMINATION VIDEO LIBRARY (7 YOUTUBE VIDEOS)
+    // -----------------------------------------------------------------------
+    const VIDEO_LIBRARY = [
+      {
+        id: 'WSi42C9Nzv8',
+        title: 'Examination of the Lymph Nodes (AMBOSS)',
+        category: 'Extraoral Examination • Step 39',
+        url: 'https://www.youtube.com/watch?v=WSi42C9Nzv8'
+      },
+      {
+        id: 'SOACjGGAeTY',
+        title: 'Head & Neck Lymph Node Palpation (Geeky Medics)',
+        category: 'Extraoral Examination • Step 39',
+        url: 'https://www.youtube.com/watch?v=SOACjGGAeTY'
+      },
+      {
+        id: 'JWmmsSUHyI8',
+        title: 'Examination of Oral Mucosa & Salivary Glands (University of Valencia)',
+        category: 'Salivary Glands & Mucosa • Step 40',
+        url: 'https://www.youtube.com/watch?v=JWmmsSUHyI8'
+      },
+      {
+        id: 'YShG67mWGMc',
+        title: 'Oral Cavity & Bimanual Palpation of Floor of Mouth / Submandibular Gland (Geeky Medics)',
+        category: 'Bimanual Palpation • Steps 40 & 48',
+        url: 'https://www.youtube.com/watch?v=YShG67mWGMc'
+      },
+      {
+        id: 'PTLC4275-Q4',
+        title: 'Temporomandibular Joint (TMJ) Clinical Examination',
+        category: 'TMJ Examination • Step 41',
+        url: 'https://www.youtube.com/watch?v=PTLC4275-Q4'
+      },
+      {
+        id: 'QMI23Admrg4',
+        title: 'Clinical Examination of Muscles of Mastication (Masseter & Temporalis)',
+        category: 'Muscles of Mastication • Step 43',
+        url: 'https://www.youtube.com/watch?v=QMI23Admrg4'
+      },
+      {
+        id: 'NEhfeB86rhk',
+        title: 'Complete Intraoral Soft Tissue Examination (Tongue, Palate & Mucosa)',
+        category: 'Intraoral Examination • Steps 44, 47 & 49',
+        url: 'https://www.youtube.com/watch?v=NEhfeB86rhk'
+      }
+    ];
+
+    // -----------------------------------------------------------------------
+    // B. 11 CURRICULUM PARTS METADATA
+    // -----------------------------------------------------------------------
+    const CURRICULUM_PARTS = [
+      { id: 1, title: 'PART 1 — PATIENT INFORMATION', start: 1, end: 2 },
+      { id: 2, title: 'PART 2 — CHIEF COMPLAINT', start: 3, end: 13 },
+      { id: 3, title: 'PART 3 — MEDICAL HISTORY', start: 14, end: 18 },
+      { id: 4, title: 'PART 4 — SOCIAL & PREGNANCY HISTORY', start: 19, end: 21 },
+      { id: 5, title: 'PART 5 — DENTAL HISTORY', start: 22, end: 25 },
+      { id: 6, title: 'PART 6 — ORAL HABITS', start: 26, end: 31 },
+      { id: 7, title: 'PART 7 — ORAL HYGIENE', start: 32, end: 35 },
+      { id: 8, title: 'PART 8 — EXTRAORAL EXAMINATION', start: 36, end: 43 },
+      { id: 9, title: 'PART 9 — INTRAORAL EXAMINATION', start: 44, end: 50 },
+      { id: 10, title: 'PART 10 — TEETH EXAMINATION', start: 51, end: 59 },
+      { id: 11, title: 'PART 11 — FINAL PRACTICAL REVISION', start: 60, end: 62 }
+    ];
+
+    // -----------------------------------------------------------------------
+    // C. COMPLETE 62-STEP CLINICAL DATASET (ZERO TRUNCATION)
+    // -----------------------------------------------------------------------
+    const STEPS_DATA = [
+      // PART 1
+      {
+        id: 1, partId: 1, partTitle: 'PART 1 — PATIENT INFORMATION',
+        title: 'Patient Information',
+        arabicExplanation: 'هي البيانات الأساسية اللي بتسجل هوية المريض بدقة قبل بدء أي فحص. لازم تتأكد من كل خانة من بطاقة المريض أو ملف العيادة وممنوع تخمين أي معلومة ناقصة.',
+        bulletsTitle: 'Mandatory Fields (9 Items)',
+        bullets: [
+          { term: 'Name', desc: 'الاسم بالكامل كما هو مسجل في البطاقة.' },
+          { term: 'ID', desc: 'رقم المريض الفعلي المسجل في العيادة أو المستشفى التعليمي.' },
+          { term: 'Sex', desc: 'Male / Female.' },
+          { term: 'Age', desc: 'العمر بالسنوات.' },
+          { term: 'Date of Birth', desc: 'تاريخ الميلاد بصيغة (DD/MM/YYYY).' },
+          { term: 'Address', desc: 'العنوان بالتفصيل.' },
+          { term: 'Nationality', desc: 'الجنسية.' },
+          { term: 'Occupation', desc: 'الوظيفة (مهمة أحياناً لمعرفة العادات المهنية أو التعرض لعوامل معينة).' },
+          { term: 'Phone', desc: 'رقم التواصل الفعال للمتابعة.' }
+        ],
+        widget: 'patientBuilder',
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Name: Ahmed Mohamed Ali\nID: 2026/125\nSex: Male\nAge: 22 years\nDate of Birth: 15/03/2004\nAddress: El-Arish, North Sinai\nNationality: Egyptian\nOccupation: Student\nPhone: 01XXXXXXXXX`,
+        goldenRuleTitle: 'Important Clinical Rules',
+        goldenRules: [
+          'اتأكد من البيانات بدقة من بطاقة المريض أو الملف.',
+          'ما تخمنش أي معلومة ناقصة.',
+          'الـ ID لازم يكون رقم المريض الفعلي المسجل في العيادة.'
+        ]
+      },
+      {
+        id: 2, partId: 1, partTitle: 'PART 1 — PATIENT INFORMATION',
+        title: 'Parent / Guardian Information',
+        arabicExplanation: 'الخانة دي بتتكتب غالبًا للمرضى القُصّر (Minors) تحت السن القانوني أو حسب سياسة العيادة والمستشفى التعليمي لأخذ الموافقة المستنيرة (Informed Consent) والتواصل مع ولي الأمر.',
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Parent / Guardian Name: Mohamed Ahmed Ali\nPhone: 01XXXXXXXXX\nSignature: __________________`
+      },
+
+      // PART 2
+      {
+        id: 3, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Chief Complaint (CC)',
+        arabicExplanation: 'الـ Chief Complaint هو السبب الرئيسي اللي المريض جاي العيادة بسببه النهاردة، وبيُكتب بصياغة طبية واضحة تعبر عن شكوى المريض الفعلية بدون أي استنتاج أو تشخيص.',
+        questions: ['"What brings you to the clinic today?"', '"What is your main complaint?"'],
+        patientQuote: '"My gums bleed when I brush."',
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'The patient complains of bleeding gums during tooth brushing.',
+        goldenRuleTitle: 'Golden Rule',
+        goldenRules: ['ما تكتبش تشخيص (Diagnosis) في الـ Chief Complaint نهائياً (مثلاً ما تكتبش Gingivitis أو Periodontitis هنا).']
+      },
+      {
+        id: 4, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'How to Write CC (Translation Table)',
+        arabicExplanation: 'المريض في العيادة هيحكي شكواه باللهجة العامية المصرية، ودورك كطبيب أسنان إنك تترجم كلامه لصياغة طبية إنجليزية دقيقة ومختصرة بدون تحويلها إلى تشخيص.',
+        widget: 'ccTranslationTable',
+        goldenRuleTitle: 'Documentation Rule',
+        goldenRules: ['اكتب شكوى المريض بلغة طبية واضحة بدون تحويلها إلى Diagnosis.']
+      },
+      {
+        id: 5, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'History of Chief Complaint (The 7 Elements)',
+        arabicExplanation: 'بعد ما تسجل الـ Chief Complaint، لازم تحلل تاريخ الشكوى من خلال 7 عناصر أساسية إلزامية في كل شيت إكلينيكي وامتحان OSCE. اضغط على أي عنصر للانتقال لشرحه التفصيلي:',
+        widget: 'sevenElementsGrid'
+      },
+      {
+        id: 6, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Onset',
+        arabicExplanation: 'الـ Onset معناه بداية المشكلة: هل بدأت فجأة (Sudden) ولا ظهرت بالتدريج على مدار وقت (Gradual)؟ وامتى بالتحديد لاحظها المريض لأول مرة؟',
+        questions: ['"When did the problem start?"', '"Did it start suddenly or gradually?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Onset: Gradual onset, approximately 2 months ago.'
+      },
+      {
+        id: 7, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Duration',
+        arabicExplanation: 'الـ Duration هو المدة الزمنية الإجمالية اللي المشكلة مستمرة خلالها من وقت ما بدأت لحد يوم زيارة العيادة (بالأيام أو الأسابيع أو الشهور أو السنين).',
+        questions: ['"How long have you been experiencing this problem?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Duration: 2 months.'
+      },
+      {
+        id: 8, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Course',
+        arabicExplanation: 'الـ Course بيوصف تطور الحالة وسلوكها مع مرور الوقت: هل بتزيد سوءاً (Progressive)، ولا بتتحسن (Improving)، ولا بتيجي وتختفي (Intermittent)، ولا مستمرة بنفس الشكل (Continuous)، ولا ثابتة (Unchanged)؟',
+        bulletsTitle: 'Clinical Course Descriptors',
+        bullets: [
+          { term: 'Progressive', desc: 'الحالة بتزيد أو بتسوء مع الوقت.' },
+          { term: 'Improving', desc: 'الحالة بتتحسن تدريجياً.' },
+          { term: 'Intermittent', desc: 'الأعراض بتيجي وتختفي على فترات.' },
+          { term: 'Continuous', desc: 'الأعراض مستمرة بدون انقطاع.' },
+          { term: 'Unchanged', desc: 'الأعراض ثابتة على نفس الوضع.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Course: Gradually progressive.'
+      },
+      {
+        id: 9, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Severity',
+        arabicExplanation: 'لو الشكوى فيها ألم، استخدم مقياس الألم (Pain Scale) من 0 إلى 10 عشان تحدد شدة الألم بدقة وتوثقه في الشيت (Mild / Moderate / Severe).',
+        questions: ['"On a scale from 0 to 10, how severe is your pain?"'],
+        widget: 'painScaleSlider',
+        normalExampleTitle: 'Default Example – What to Write in Chart',
+        normalExample: 'Severity: Moderate pain (5/10).'
+      },
+      {
+        id: 10, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Nature',
+        arabicExplanation: 'الـ Nature هو وصف طبيعة الشكوى أو نوع الألم أو النزيف بالظبط (مثلاً: ألم حاد Sharp، ألم خفيف مستمر Dull، ألم نابض Throbbing، حرقان Burning، نزيف مع الغسيل Bleeding on brushing، أو نزيف تلقائي Spontaneous bleeding).',
+        questions: ['"Can you describe your pain?"', '"Does your gum bleed only when brushing or by itself?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Nature: Throbbing pain.'
+      },
+      {
+        id: 11, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Predisposing Factors',
+        arabicExplanation: 'هي العوامل اللي ساعدت على ظهور المشكلة أو بتزودها (زي إهمال غسيل الأسنان Poor oral hygiene، التدخين Smoking، تراكم الجير والبلاك، السكر غير المنتظم، أو الأكل الساقع/السخن في حالة الألم).',
+        questions: ['"Do you smoke?"', '"How often do you brush your teeth?"', '"What triggers or worsens the problem?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Predisposing factors: Poor oral hygiene and smoking (patient-reported).'
+      },
+      {
+        id: 12, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Relieving Factors',
+        arabicExplanation: 'هي الحاجات اللي بتقلل المشكلة أو بتريح المريض ولو بشكل مؤقت (زي المسكنات Analgesics، المضمضة بالماء الدافئ والملح، أو تجنب الأكل على الناحية المصابة).',
+        questions: ['"What makes the pain better?"', '"Does anything relieve your symptoms?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Relieving factors: Temporary relief after taking analgesics.'
+      },
+      {
+        id: 13, partId: 2, partTitle: 'PART 2 — CHIEF COMPLAINT',
+        title: 'Complete CC Example',
+        arabicExplanation: 'ده نموذج متكامل وجاهز للنسخ بيجمع العناصر السبعة لـ History of Chief Complaint بصياغة إكلينيكية نموذجية للعيادة والامتحان:',
+        normalExampleTitle: 'Full Ready-to-Copy Block',
+        normalExample: `Onset: Gradual onset, approximately 2 months ago.\nDuration: 2 months.\nCourse: Intermittent.\nSeverity: Mild.\nNature: Bleeding during tooth brushing.\nPredisposing factors: Poor oral hygiene.\nRelieving factors: None reported.`
+      },
+
+      // PART 3
+      {
+        id: 14, partId: 3, partTitle: 'PART 3 — MEDICAL HISTORY',
+        title: 'Medical History Screening',
+        arabicExplanation: 'قبل أي فحص أو تدخل علاجي، لازم تعمل مسح عام للحالة الصحية للمريض وتسأله هل بيتابع مع طبيب بشري حالياً أو بياخد أي أدوية بانتظام.',
+        questions: ['"Are you under care of a physician?"', '"Are you presently taking any medication?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Under physician's care: Yes.\nCurrently taking medication: Yes.`
+      },
+      {
+        id: 15, partId: 3, partTitle: 'PART 3 — MEDICAL HISTORY',
+        title: 'Medications Documentation',
+        arabicExplanation: 'لو المريض بياخد أدوية، سجل بدقة: اسم الدواء العلمي أو التجاري (Medication name)، الجرعة (Dose)، عدد المرات في اليوم (Frequency)، وطريقة الأخذ لو معروفة (Route if known).',
+        bulletsTitle: '4 Key Components to Document',
+        bullets: [
+          { term: 'Medication Name', desc: 'اسم الدواء بدقة.' },
+          { term: 'Dose', desc: 'التركيز أو الجرعة (مثل 500 mg).' },
+          { term: 'Frequency', desc: 'معدل التكرار (مثل once daily / twice daily).' },
+          { term: 'Route (if known)', desc: 'طريقة الاستخدام (مثل orally).' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Metformin 500 mg orally twice daily.\nAmlodipine 5 mg orally once daily.`
+      },
+      {
+        id: 16, partId: 3, partTitle: 'PART 3 — MEDICAL HISTORY',
+        title: 'Current Medical Problems',
+        arabicExplanation: 'اسأل المريض بشكل مباشر ومنظم عن الأمراض المزمنة والمشاكل الصحية الحالية، ووثق الإجابة سواء كانت Yes أو No لكل بند في الشيت:',
+        bulletsTitle: 'Systemic Checklist (اسأل عن)',
+        bullets: [
+          { term: 'Diabetes', desc: 'مرض السكري (واسأل عن النوع والتحكم فيه).' },
+          { term: 'Hypertension', desc: 'ارتفاع ضغط الدم.' },
+          { term: 'Heart disease', desc: 'أمراض القلب أو الصمامات أو الدعامات.' },
+          { term: 'Thyroid disease', desc: 'أمراض الغدة الدرقية.' },
+          { term: 'Liver disease', desc: 'أمراض الكبد أو الالتهاب الكبدي.' },
+          { term: 'Lung disease', desc: 'أمراض الجهاز التنفسي والربو.' },
+          { term: 'Bleeding disorders', desc: 'أمراض سيولة الدم أو النزيف.' },
+          { term: 'HIV/AIDS', desc: 'نقص المناعة المكتسب.' },
+          { term: 'Others', desc: 'أي أمراض أخرى يذكرها المريض.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Diabetes: Yes, Type 2.\nHypertension: No.\nHeart disease: No.\nThyroid disease: No.\nLiver disease: No.\nLung disease: No.\nBleeding disorder: No.\nOthers: None reported.`
+      },
+      {
+        id: 17, partId: 3, partTitle: 'PART 3 — MEDICAL HISTORY',
+        title: 'Previous Illnesses, Surgeries & Allergies',
+        arabicExplanation: 'لازم تسأل المريض عن أي عمليات جراحية سابقة أو دخول للمستشفى، والأهم من ذلك الحساسية تجاه أي أدوية (خاصة البنسلين والمسكنات والمخدر الموضعي) أو اللاتكس.',
+        questions: ['"Have you ever undergone surgery?"', '"Have you ever been admitted to hospital?"', '"Are you allergic to any medications?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Previous surgeries: Appendectomy in 2020.\nAllergies: Penicillin allergy (patient reports skin rash).`
+      },
+      {
+        id: 18, partId: 3, partTitle: 'PART 3 — MEDICAL HISTORY',
+        title: 'Medical History FAQ',
+        arabicExplanation: 'أهم الأسئلة الشفوية اللي بتتسأل في العيادة وامتحان الـ OSCE بخصوص التاريخ المرضي:',
+        faqList: [
+          { q: 'Q1. Why ask about Diabetes?', a: 'Because it may affect wound healing and infection risk (and has a bidirectional relationship with periodontal disease).' },
+          { q: 'Q2. Why ask about anticoagulants?', a: 'Because of possible bleeding risk during probing, scaling, or surgical periodontal procedures.' },
+          { q: 'Q3. Why ask about allergies?', a: 'To prevent adverse or life-threatening allergic reactions when prescribing antibiotics, analgesics, or using materials.' },
+          { q: 'Q4. If medication is unknown?', a: 'Document that the patient is taking an unidentified medication and that details need verification before invasive treatment.' }
+        ]
+      },
+
+      // PART 4
+      {
+        id: 19, partId: 4, partTitle: 'PART 4 — SOCIAL & PREGNANCY HISTORY',
+        title: 'Tobacco & Alcohol',
+        arabicExplanation: 'التدخين من أهم عوامل الخطر (Risk Factors) اللي بتزود شدة أمراض اللثة وبتقلل الاستجابة للعلاج، وبيخفي علامات النزيف بسبب انقباض الأوعية الدموية (Vasoconstriction).',
+        questions: ['"Do you currently smoke?"', '"How many cigarettes do you smoke daily?"'],
+        goldenRuleTitle: 'Clinical Note',
+        goldenRules: ['Smoking is an important periodontal risk factor and can mask gingival bleeding.'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Current tobacco use: Yes.\nType: Cigarettes.\nFrequency: 10 cigarettes/day.`
+      },
+      {
+        id: 20, partId: 4, partTitle: 'PART 4 — SOCIAL & PREGNANCY HISTORY',
+        title: 'Smoking Cessation Status',
+        arabicExplanation: 'لو المريض بيحاول يبطل تدخين حالياً أو بطّل فعلاً في الماضي، لازم توثق الحالة والمدة الزمنية بدقة لأن تعافي أنسجة اللثة بيتحسن تدريجياً بعد التوقف عن التدخين.',
+        bulletsTitle: 'Documentation Scenarios',
+        bullets: [
+          { term: 'Option A (Currently Quitting)', desc: 'المريض في مرحلة الإقلاع عن التدخين حالياً.' },
+          { term: 'Option B (Former Smoker)', desc: 'مدخن سابق وتوقف عن التدخين منذ فترة محددة.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Option A (Currently Quitting):\nAre you quitting? Yes. Period: 2 months.\n\nOption B (Former Smoker):\nFormer smoker. Stopped smoking 1 year ago.`
+      },
+      {
+        id: 21, partId: 4, partTitle: 'PART 4 — SOCIAL & PREGNANCY HISTORY',
+        title: 'Pregnancy History',
+        arabicExplanation: 'بالنسبة للمريضات الإناث في سن الإنجاب، لازم نسأل عن وجود حمل أو رضاعة، ومدة الحمل، وأي مضاعفات زي ارتفاع الضغط أو سكر الحمل، لأن التغيرات الهرمونية بتزود التهاب اللثة (Pregnancy Gingivitis).',
+        bulletsTitle: 'Checklist (اسأل عن)',
+        bullets: [
+          { term: 'Pregnancy duration', desc: 'عمر الحمل بالأسابيع أو الشهور (أهمية الثلث الثاني Second Trimester للعلاج الآمن).' },
+          { term: 'High/low blood pressure', desc: 'مشاكل ضغط الدم أثناء الحمل.' },
+          { term: 'High blood glucose', desc: 'سكر الحمل (Gestational diabetes).' },
+          { term: 'Nursing', desc: 'هل توجد رضاعة طبيعية حالياً؟' },
+          { term: 'Previous/current complications', desc: 'أي مضاعفات صحية سابقة أو حالية.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Pregnancy: 24 weeks.\nBlood pressure complications: No.\nHigh blood glucose: No.\nNursing: No.\nComplications: None reported.`
+      },
+
+      // PART 5
+      {
+        id: 22, partId: 5, partTitle: 'PART 5 — DENTAL HISTORY',
+        title: 'Previous Dental Visits',
+        arabicExplanation: 'سؤال المريض عن زياراته السابقة لطبيب الأسنان بيديك فكرة عن مدى اهتمامه بصحة الفم وانتظامه في المتابعة الدورية.',
+        questions: ['"When was your last dental appointment?"', '"Do you visit the dentist regularly or only when you have pain?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Previous dental visits: Yes.\nLast dental visit: Approximately 1 year ago.`
+      },
+      {
+        id: 23, partId: 5, partTitle: 'PART 5 — DENTAL HISTORY',
+        title: 'Previous Dental Procedures',
+        arabicExplanation: 'اسأل المريض عن كل الإجراءات العلاجية اللي عملها في أسنانه قبل كده، واذكر رقم السن بنظام FDI كلما أمكن ذلك:',
+        bulletsTitle: 'Dental Procedures Checklist (اسأل عن)',
+        bullets: [
+          { term: 'Restorations', desc: 'حشوات تجميلية أو مملغم.' },
+          { term: 'Extractions', desc: 'خلع أسنان سابقة وسبب الخلع.' },
+          { term: 'RCT', desc: 'علاج عصب (Root Canal Treatment).' },
+          { term: 'Scaling', desc: 'تنظيف جير وتلميع سابق.' },
+          { term: 'Periodontal treatment', desc: 'علاج لثة عميق أو جراحات لثوية.' },
+          { term: 'Orthodontics', desc: 'تقويم أسنان سابق.' },
+          { term: 'Crowns & Implants', desc: 'تركيبات ثابتة أو زراعة أسنان.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Previous dental treatment:\n1. Extraction of tooth 36.\n2. Composite restoration of tooth 11.\n3. Previous scaling and polishing.`
+      },
+      {
+        id: 24, partId: 5, partTitle: 'PART 5 — DENTAL HISTORY',
+        title: 'Previous Complications',
+        arabicExplanation: 'مهم جداً تعرف لو المريض حصلت له أي مضاعفات أثناء أو بعد علاج الأسنان سابقاً عشان تاخد احتياطاتك الوقائية في العيادة.',
+        questions: ['"Have you ever experienced any problems after dental treatment?"'],
+        bulletsTitle: 'Common Examples to Ask About',
+        bullets: [
+          { term: 'Excessive bleeding', desc: 'نزيف مستمر بعد الخلع أو التنظيف.' },
+          { term: 'Syncope', desc: 'إغماء أو دوخة أثناء الجلسة.' },
+          { term: 'Allergic reaction', desc: 'حساسية من البنج أو الأدوية.' },
+          { term: 'Prolonged numbness', desc: 'تنميل مستمر لفترة طويلة.' },
+          { term: 'Postoperative swelling', desc: 'تورم أو عدوى بعد العلاج.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Previous complications: Yes.\nPatient reported fainting during a previous dental procedure.`
+      },
+      {
+        id: 25, partId: 5, partTitle: 'PART 5 — DENTAL HISTORY',
+        title: 'Dental History FAQ',
+        arabicExplanation: 'إجابات نموذجية مختصرة لأسئلة التقييم الإكلينيكي في قسم التاريخ السني:',
+        faqList: [
+          { q: 'Previous extraction:', a: 'Helps understand treatment history, past disease severity, and reason for tooth loss.' },
+          { q: 'Previous anesthesia:', a: 'Helps identify adverse reactions, allergies, or history of syncope.' },
+          { q: 'Previous periodontal treatment:', a: 'Helps assess prior care, patient compliance, and response to scaling/root planing.' },
+          { q: 'Unknown tooth number:', a: 'Document as unknown, confirm clinically during intraoral exam, and never invent a tooth number.' }
+        ]
+      },
+
+      // PART 6
+      {
+        id: 26, partId: 6, partTitle: 'PART 6 — ORAL HABITS',
+        title: 'Oral Habits Overview',
+        arabicExplanation: 'العادات الفموية الخاطئة (Parafunctional & Oral Habits) ممكن تسبب تآكل في الأسنان، حركة في الأسنان، إجهاد في عضلات المضغ ومفصل الفك، أو إصابات في الأنسجة الرخوة.',
+        bulletsTitle: '8 Key Oral Habits to Screen',
+        bullets: [
+          { term: 'Thumb sucking', desc: 'مص الإصبع.' },
+          { term: 'Tongue thrusting', desc: 'دفع اللسان للأمام أثناء البلع.' },
+          { term: 'Mouth breathing', desc: 'التنفس من الفم.' },
+          { term: 'Clenching', desc: 'الجز أو الضغط على الأسنان.' },
+          { term: 'Bruxism', desc: 'طحن الأسنان اللاإرادي (خاصة أثناء النوم).' },
+          { term: 'Pen biting', desc: 'عض الأقلام أو الأجسام الصلبة.' },
+          { term: 'Lip biting', desc: 'عض الشفاه.' },
+          { term: 'Cheek biting', desc: 'عض باطن الخد.' }
+        ]
+      },
+      {
+        id: 27, partId: 6, partTitle: 'PART 6 — ORAL HABITS',
+        title: 'Thumb Sucking & Tongue Thrusting',
+        arabicExplanation: 'مص الإصبع (Thumb sucking) لو استمر لسن متأخر ممكن يرتبط بـ Open bite أو Increased overjet. أما دفع اللسان (Tongue thrusting) فتقدر تلاحظه بمراقبة حركة اللسان والشفايف أثناء البلع.',
+        normalExampleTitle: 'Examples – What to Write in Chart',
+        normalExample: `Thumb sucking: Reported during childhood.\nTongue thrusting: Suspected during swallowing assessment.`
+      },
+      {
+        id: 28, partId: 6, partTitle: 'PART 6 — ORAL HABITS',
+        title: 'Mouth Breathing',
+        arabicExplanation: 'التنفس من الفم بيسبب جفاف اللثة الأمامية العلوية (Loss of salivary protection)، وده بيزود التهاب وتضخم اللثة في المنطقة الأمامية العلوية.',
+        questions: ['"Do you usually breathe through your mouth?"', '"Do you wake up with a dry mouth?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Mouth breathing: Reported by the patient, especially during sleep.'
+      },
+      {
+        id: 29, partId: 6, partTitle: 'PART 6 — ORAL HABITS',
+        title: 'Clenching & Bruxism',
+        arabicExplanation: 'فرق بين المصطلحين بدقة: الـ Clenching هو الضغط المستمر على الأسنان بدون حركة طحن واضحة، أما الـ Bruxism فهو طحن الأسنان (Grinding) أو الضغط عليها ضمن نشاط عضلي غير وظيفي.',
+        bulletsTitle: 'Clinical Examination Signs to Look For',
+        bullets: [
+          { term: 'Tooth wear & Wear facets', desc: 'أسطح تآكل لامعة ومسطحة على الأسنان.' },
+          { term: 'Masseter & Temporalis', desc: 'تضخم أو ألم عند الضغط على عضلات المضغ.' },
+          { term: 'Jaw fatigue', desc: 'إجهاد أو تيبس في الفك عند الاستيقاظ من النوم.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Bruxism: Sleep-related teeth grinding reported by the patient.'
+      },
+      {
+        id: 30, partId: 6, partTitle: 'PART 6 — ORAL HABITS',
+        title: 'Pen, Lip & Cheek Biting',
+        arabicExplanation: 'عض الخد أو الشفة بشكل متكرر بيظهر غالباً في صورة خط أبيض بارز على الغشاء المخاطي للخد (Linea alba) أو تقرحات/تقرن موضعي (Frictional keratosis).',
+        questions: ['"Do you frequently bite your lips or cheeks?"', '"Do you have a habit of chewing on pens or nails?"'],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Cheek biting: Reported by the patient.'
+      },
+      {
+        id: 31, partId: 6, partTitle: 'PART 6 — ORAL HABITS',
+        title: 'Oral Habits Documentation',
+        arabicExplanation: 'نموذج توثيق متكامل لقسم العادات الفموية في الشيت الإكلينيكي مع التمييز الواضح بين ما أبلغ عنه المريض وما تم رصده إكلينيكياً:',
+        normalExampleTitle: 'Full Documentation Example',
+        normalExample: `Clenching: Present during daytime.\nBruxism: Sleep-related grinding reported by the patient.\nOther habits: None reported.`
+      },
+
+      // PART 7
+      {
+        id: 32, partId: 7, partTitle: 'PART 7 — ORAL HYGIENE',
+        title: 'Toothbrush Use',
+        arabicExplanation: 'تقييم روتين تفريش الأسنان اليومي بيساعدك تفهم سبب تراكم البلاك وتحدد خطة التوعية الصحية (Oral Hygiene Instructions - OHI) المناسبة للمريض.',
+        bulletsTitle: '4 Questions Checklist (اسأل عن)',
+        bullets: [
+          { term: 'Frequency', desc: 'كام مرة في اليوم؟' },
+          { term: 'Duration', desc: 'مدة التفريش قد إيه؟' },
+          { term: 'Type', desc: 'نوع الفرشاة (Manual / Electric) ونعومة الشعيرات (Soft / Medium / Hard).' },
+          { term: 'Age of toothbrush', desc: 'بتغير الفرشاة كل قد إيه؟' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Toothbrush use: Yes.\nFrequency: Twice daily.\nDuration: 2 minutes.\nType: Manual soft-bristled toothbrush.\nAge: 3 months.`
+      },
+      {
+        id: 33, partId: 7, partTitle: 'PART 7 — ORAL HYGIENE',
+        title: 'Brushing Technique',
+        arabicExplanation: 'اسأل المريض بيغسل أسنانه بأي طريقة، لأن التفريش الأفقي العنيف (Horizontal scrubbing) بيسبب تآكل عنق السن (Abrasion) وانحسار اللثة (Gingival recession).',
+        bulletsTitle: 'Methods & Modified Bass Steps',
+        bullets: [
+          { term: 'Common Methods', desc: 'Bass, Modified Bass, Stillman, Horizontal scrubbing.' },
+          { term: '1. Angulation', desc: 'Angle approximately 45° toward gingival margin.' },
+          { term: '2. Vibratory Motion', desc: 'Short gentle vibratory movements followed by sweeping occlusally.' },
+          { term: '3. Complete Surfaces', desc: 'Clean all tooth surfaces systematically.' },
+          { term: '4. Gentle Pressure', desc: 'Avoid excessive force.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Brushing technique: Modified Bass.'
+      },
+      {
+        id: 34, partId: 7, partTitle: 'PART 7 — ORAL HYGIENE',
+        title: 'Other Cleaning Aids',
+        arabicExplanation: 'الفرشاة لوحدها مش بتوصل للمسافات البينية بين الأسنان (Interproximal areas)، فلازم تسأل عن وسائل التنظيف الإضافية:',
+        bulletsTitle: 'Interdental & Adjunctive Aids Checklist',
+        bullets: [
+          { term: 'Dental floss', desc: 'خيط الأسنان الطبي (للمسافات الضيقة).' },
+          { term: 'Interdental brushes', desc: 'فرش ما بين الأسنان (ممتازة للمسافات الواسعة ومرضى Periodontitis).' },
+          { term: 'Mouthwash', desc: 'غسول الفم ونوعه.' },
+          { term: 'Water flosser', desc: 'جهاز الخيط المائي.' },
+          { term: 'Tongue scraper', desc: 'مكشطة تنظيف اللسان.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: `Dental floss: Yes, occasionally.\nMouthwash: Yes, daily.\nInterdental brush: No.`
+      },
+      {
+        id: 35, partId: 7, partTitle: 'PART 7 — ORAL HYGIENE',
+        title: 'Oral Hygiene FAQ',
+        arabicExplanation: 'أهم النصائح والمفاهيم الأساسية في صحة الفم اللي لازم تكون عارفها كويس:',
+        faqList: [
+          { q: 'Brushing Frequency & Duration:', a: 'Brush twice daily for approximately 2 minutes using a soft-bristled toothbrush.' },
+          { q: 'Toothbrush Replacement:', a: 'Replace every 3–4 months or earlier if worn/frayed.' },
+          { q: 'Role of Mouthwash:', a: 'Mouthwash is an adjunct and does not replace mechanical toothbrushing.' }
+        ]
+      },
+
+      // PART 8
+      {
+        id: 36, partId: 8, partTitle: 'PART 8 — EXTRAORAL EXAMINATION',
+        title: 'Introduction to Extraoral Examination',
+        arabicExplanation: 'الـ Extraoral Examination هو الفحص الإكلينيكي للأنسجة والتركيبات التشريحية الموجودة خارج تجويف الفم، وبيتم قبل ما نبدأ فحص الفم من الداخل.',
+        bulletsTitle: '6 Examination Areas',
+        bullets: [
+          { term: '1. Head & Face', desc: 'الرأس والوجه والتناسق العام.' },
+          { term: '2. Neck', desc: 'الرقبة.' },
+          { term: '3. Lymph Nodes', desc: 'العقد الليمفاوية في الرأس والرقبة.' },
+          { term: '4. Salivary Glands', desc: 'الغدد اللعابية الكبرى.' },
+          { term: '5. TMJ', desc: 'مفصل الفك الصدغي.' },
+          { term: '6. Muscles of Mastication', desc: 'عضلات المضغ.' }
+        ],
+        goldenRuleTitle: '4 Core Principles',
+        goldenRules: ['1. Inspection → 2. Palpation → 3. Comparison → 4. Documentation']
+      },
+      {
+        id: 37, partId: 8, partTitle: 'PART 8 — EXTRAORAL EXAMINATION',
+        title: 'Head & Face Examination',
+        arabicExplanation: 'اقف قدام المريض وهو قاعد في وضع مستقيم، وبص على الوجه من الأمام عشان تقارن بين الناحية اليمين والشمال وتلاحظ أي تورم أو عدم تناسق.',
+        bulletsTitle: 'What to Examine & Sequence',
+        bullets: [
+          { term: 'What to Examine', desc: 'Facial symmetry, Facial swelling, Deformity, Scars, Skin changes.' },
+          { term: 'How to Examine', desc: 'Position facing the patient → Look straight ahead → Observe from front → Compare both sides → Palpate abnormal areas when indicated.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Head & Face: Facial symmetry is maintained. No visible swelling or deformity.',
+        abnormalExampleTitle: 'Abnormal Example',
+        abnormalExample: 'Head & Face: Facial asymmetry with localized swelling over the left mandibular region.'
+      },
+      {
+        id: 38, partId: 8, partTitle: 'PART 8 — EXTRAORAL EXAMINATION',
+        title: 'Neck Examination',
+        arabicExplanation: 'افحص الرقبة بصرياً من الأمام والجوانب للتأكد من تناسقها وعدم وجود أي أورام أو ندبات، ولاحظ حرية حركة الرقبة.',
+        bulletsTitle: 'What to Examine',
+        bullets: [
+          { term: 'Parameters', desc: 'Neck symmetry, Swelling, Masses, Scars, Tenderness, Movement.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Neck: Neck appears symmetrical. No visible swelling or masses. No apparent restriction of movement.'
+      },
+      {
+        id: 39, partId: 8, partTitle: 'PART 8 — EXTRAORAL EXAMINATION',
+        title: 'Lymph Node Examination (High-Yield Practical)',
+        arabicExplanation: 'الـ Lymph Nodes هي العقد الليمفاوية، وبتساعد في تقييم الحالات المرتبطة بالعدوى والالتهابات. فحصها خطوة أساسية جداً في امتحان الـ OSCE.',
+        bulletsTitle: 'Practical Examination – Step by Step',
+        bullets: [
+          { term: '1. Patient Position', desc: 'خلي المريض قاعد، والرقبة مرتاحة، والرأس في وضع مريح.' },
+          { term: '2. Explain the Procedure', desc: '"I am going to gently examine the lymph nodes in your neck."' },
+          { term: '3. Palpation', desc: 'استخدم Finger pads بحركات دائرية لطيفة، وامشي بشكل منظم.' },
+          { term: '4. Examination Sequence', desc: 'Submental → Submandibular → Preauricular → Postauricular → Occipital → Cervical chains → Supraclavicular (when indicated).' },
+          { term: '5. Compare Both Sides', desc: 'قارن دائماً بين الناحية اليمين والشمال.' },
+          { term: '6. Assess 8 Parameters (if palpable)', desc: 'Site, Size, Number, Tenderness, Consistency, Mobility, Surface, Fixation.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Lymph Nodes: No palpable or tender cervical lymphadenopathy.',
+        abnormalExampleTitle: 'Abnormal Example',
+        abnormalExample: 'Lymph Nodes: Palpable, tender, mobile left submandibular lymph node.',
+        embeddedVideoIds: ['WSi42C9Nzv8', 'SOACjGGAeTY'],
+        faqList: [
+          { q: 'Q: What do you assess in a palpable lymph node?', a: 'Site, size, number, tenderness, consistency, mobility, surface, and fixation.' },
+          { q: 'Q: What is the difference between a tender and non-tender lymph node?', a: 'Tenderness is pain elicited during palpation; it may occur in inflammatory conditions, but it is not diagnostic on its own.' }
+        ]
+      },
+      {
+        id: 40, partId: 8, partTitle: 'PART 8 — EXTRAORAL EXAMINATION',
+        title: 'Salivary Glands Examination',
+        arabicExplanation: 'فحص الغدد اللعابية الكبرى بيشمل المعاينة البصرية والجس اللطيف للتأكد من عدم وجود تضخم أو ألم أو انسداد في القنوات اللعابية.',
+        bulletsTitle: 'Major Salivary Glands & Technique',
+        bullets: [
+          { term: '1. Parotid Gland', desc: 'مكانها أمام وأسفل الأذن ناحية الـ Mandibular ramus. افحصها بصرياً، قارن اليمين والشمال، واعمل Palpation بلطف واسأل عن الألم.' },
+          { term: '2. Submandibular Gland', desc: 'موجودة تحت الـ Mandible. افحصها من الخارج، وعند اللزوم اعمل Bimanual Palpation (إصبع داخل الفم ويد من الخارج).' },
+          { term: '3. Sublingual Gland', desc: 'موجودة في الـ Floor of the Mouth والفحص الأساسي ليها Intraoral.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Salivary Glands: No visible enlargement or tenderness of the parotid and submandibular glands.',
+        abnormalExampleTitle: 'Abnormal Example',
+        abnormalExample: 'Salivary Glands: Localized swelling over the right parotid region.',
+        embeddedVideoIds: ['JWmmsSUHyI8', 'YShG67mWGMc']
+      },
+      {
+        id: 41, partId: 8, partTitle: 'PART 8 — EXTRAORAL EXAMINATION',
+        title: 'TMJ Examination (Joint Movement & Joint Sounds)',
+        arabicExplanation: 'الـ TMJ هو Temporomandibular Joint (المفصل اللي بيربط الـ Mandible بالـ Temporal bone). أثناء وضع أطراف الأصابع (Finger pads) أمام الـ Tragus (أو داخل فتحة الأذن الخارجية بلطف) والمريض بيفتح ويقفل ببطء، بنفرق بين نوعين أساسيين من الأصوات:',
+        bulletsTitle: 'Detailed Clinical Guide to TMJ Joint Sounds',
+        bullets: [
+          { term: 'What You Examine', desc: 'Opening, Closing, Deviation, Deflection, Clicking, Crepitus, Pain, Limitation.' },
+          {
+            term: '1. Clicking / Popping (طقطقة واضحة ومحددة)',
+            desc: 'الوصف: صوت طقطقة قصير وحاد (Brief, distinct snapping or popping sound) بيحصل في نقطة معينة أثناء الفتح (Opening click) أو الإغلاق (Closing click) أو الاتنين مع بعض (Reciprocal clicking). الدلالة الإكلينيكية: بيدل غالباً على انزلاق غضروف المفصل القابل للرد (Anterior Disc Displacement with Reduction)؛ يعني الغضروف بيكون متحرك لقدام ولما الفك يفتح بينط الغضروف ويرجع مكانه فوق رأس الـ Condyle فيعمل صوت الـ Click.'
+          },
+          {
+            term: '2. Crepitus / Crepitation (خشونة أو صوت طحن/صرير مستمر)',
+            desc: 'الوصف: صوت احتكاك خشن ومستمر يشبه صوت المشي على الحصى أو فرك الرمل (Continuous grating, grinding, or crunching sound) ومش بيكون طقطقة لحظية واحدة. الدلالة الإكلينيكية: بيدل غالباً على وجود تآكل وخشونة في أسطح العظام والغضروف (Degenerative Joint Disease / Osteoarthritis) أو انثقاب في الغضروف (Disc perforation) واحتكاك الأسطح العظمية ببعضها.'
+          }
+        ],
+        goldenRuleTitle: 'Documentation Rule for TMJ Sounds',
+        goldenRules: ['لازم تسجل في الـ Chart نوع الصوت (Clicking أم Crepitus)، والناحية (Right, Left, أو Bilateral)، وهل بيحصل مع الفتح ولا القفل، وهل معاه ألم (Pain) ولا لأ.'],
+        questions: [
+          '"Do you experience clicking or grinding sounds when opening your mouth?"',
+          '"Do you have pain around your jaw joint?"',
+          '"Does your jaw ever lock?"'
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'TMJ: Normal mandibular movements. No clicking, crepitus or tenderness.',
+        abnormalExampleTitle: 'Abnormal Example',
+        abnormalExample: 'TMJ: Clicking noted in the right TMJ during mouth opening.',
+        embeddedVideoIds: ['PTLC4275-Q4']
+      },
+      {
+        id: 42, partId: 8, partTitle: 'PART 8 — EXTRAORAL EXAMINATION',
+        title: 'Deviation vs Deflection',
+        arabicExplanation: 'سؤال كلاسيكي في كل امتحان عملي وشفوي: إزاي تفرق بين حركة انحراف الفك المؤقتة والمستمرة أثناء فتح الفم؟',
+        bulletsTitle: 'Clinical Comparison',
+        bullets: [
+          { term: 'Deviation', desc: 'الفك يتحرك ناحية معينة أثناء الفتح، لكنه يرجع للـ Midline قبل نهاية الفتح.' },
+          { term: 'Deflection', desc: 'الفك يتحرك ناحية واحدة وبيفضل منحرف ناحية نفس الجانب عند نهاية الفتح.' }
+        ],
+        faqList: [
+          { q: 'Q: What is the difference between deviation and deflection?', a: 'Deviation is a temporary shift that returns toward the midline, whereas deflection is a persistent shift that does not return to the midline during opening.' }
+        ]
+      },
+      {
+        id: 43, partId: 8, partTitle: 'PART 8 — EXTRAORAL EXAMINATION',
+        title: 'Muscles of Mastication Examination',
+        arabicExplanation: 'العضلات الرئيسية للمضغ: Masseter, Temporalis, Medial Pterygoid, Lateral Pterygoid. في الفحص الروتيني بنركز على العضلات السطحية (Masseter & Temporalis).',
+        bulletsTitle: 'Routine Screening Focus',
+        bullets: [
+          { term: '1. Masseter Muscle', desc: 'من الـ Zygomatic arch لحد الـ Mandibular angle. اطلب من المريض يجز برفق (Clench) وافحص من أعلى لأسفل وقارن اليمين والشمال.' },
+          { term: '2. Temporalis Muscle', desc: 'منطقة الـ Temporal fossa ناحية الصدغ. اطلب Clenching بسيط وافحص أجزاء العضلة وقارن الجانبين.' },
+          { term: '3. Medial & Lateral Pterygoid', desc: 'لا يتم فحصها بالـ Intraoral palpation في الفحص الروتيني إلا عند وجود Indication واضح وتدريب إكلينيكي لتجنب إيلام المريض بلا داعي.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Masticatory Muscles: Masseter and temporalis muscles are non-tender bilaterally.',
+        abnormalExampleTitle: 'Abnormal Example',
+        abnormalExample: 'Masticatory Muscles: Tenderness noted over the right masseter muscle on palpation.',
+        embeddedVideoIds: ['QMI23Admrg4']
+      },
+
+      // PART 9
+      {
+        id: 44, partId: 9, partTitle: 'PART 9 — INTRAORAL EXAMINATION',
+        title: 'Introduction to Intraoral Examination',
+        arabicExplanation: 'بعد الانتهاء من الفحص الخارجي، بنبدأ الفحص المنظم داخل تجويف الفم (Intraoral Soft Tissue & Teeth Examination) باستخدام الإضاءة الجيدة والمرآة والشاش.',
+        bulletsTitle: '6 Areas, Instruments & Sequence',
+        bullets: [
+          { term: '6 Areas to Examine', desc: '1. Buccal Mucosa and Vestibule → 2. Labial Mucosa and Vestibule → 3. Tongue → 4. Floor of the Mouth → 5. Palate → 6. Teeth.' },
+          { term: 'Required Instruments', desc: 'Mouth Mirror, Dental Light, Gauze, Gloves, PPE.' },
+          { term: 'Basic Sequence', desc: 'Explain → Obtain consent → Position → Inspect → Palpate when indicated → Document.' }
+        ],
+        embeddedVideoIds: ['NEhfeB86rhk']
+      },
+      {
+        id: 45, partId: 9, partTitle: 'PART 9 — INTRAORAL EXAMINATION',
+        title: 'Buccal Mucosa & Vestibule',
+        arabicExplanation: 'استخدم مرآة الفم لإبعاد الخد برفق وفحص بطانة الخد الداخلية (Buccal Mucosa) وفتحة قناة الغدة النكفية، بالإضافة للمسافة بين الخد والأسنان واللثة (Buccal Vestibule).',
+        bulletsTitle: 'Definitions & Parameters',
+        bullets: [
+          { term: 'Buccal Mucosa', desc: 'بطانة الخد الداخلية.' },
+          { term: 'Buccal Vestibule', desc: 'المسافة بين الخد والأسنان والـ Alveolar mucosa.' },
+          { term: 'Parameters', desc: 'Colour, Texture, Moisture, Symmetry, Swelling, Tenderness.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Buccal Mucosa and Vestibule: Pink, moist and intact bilaterally. No visible abnormalities.',
+        abnormalExampleTitle: 'Abnormal Example',
+        abnormalExample: 'Buccal Mucosa: Localized white area on the right buccal mucosa.'
+      },
+      {
+        id: 46, partId: 9, partTitle: 'PART 9 — INTRAORAL EXAMINATION',
+        title: 'Labial Mucosa & Vestibule',
+        arabicExplanation: 'اقلب الشفة العلوية ثم السفلية برفق لفحص الغشاء المخاطي الداخلي للشفاه (Labial Mucosa)، وعمق الدهليز الشفوي (Labial Vestibule)، وارتباط الـ Labial frena.',
+        bulletsTitle: 'How to Examine',
+        bullets: [
+          { term: 'Sequence', desc: 'Retract upper lip → Inspect upper labial mucosa → Retract lower lip → Inspect lower labial mucosa → Examine labial vestibule & labial frena.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Labial Mucosa and Vestibule: Pink, moist and intact. No visible abnormalities.'
+      },
+      {
+        id: 47, partId: 9, partTitle: 'PART 9 — INTRAORAL EXAMINATION',
+        title: 'Tongue Examination',
+        arabicExplanation: 'لازم تفحص جميع أسطح اللسان وحركته في كل الاتجاهات. استخدم 2x2 Gauze لمسك طرف اللسان برفق وسحبه لليمين والشمال لفحص الحواف الجانبية (Lateral borders).',
+        bulletsTitle: 'Areas & Mobility',
+        bullets: [
+          { term: 'Areas', desc: 'Dorsal surface, Ventral surface, Right lateral border, Left lateral border.' },
+          { term: 'Mobility', desc: 'Right, Left, Protrude, Elevate. Use 2x2 Gauze to gently hold and retract the tongue laterally.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Tongue: Centrally positioned and mobile in all directions. Dorsal, ventral and lateral surfaces show no visible abnormalities.',
+        embeddedVideoIds: ['NEhfeB86rhk']
+      },
+      {
+        id: 48, partId: 9, partTitle: 'PART 9 — INTRAORAL EXAMINATION',
+        title: 'Floor of the Mouth',
+        arabicExplanation: 'اطلب من المريض يرفع لسانه لسقف الحلق، ووجه الإضاءة لفحص قاع الفم والمنطقة تحت اللسان وفتحات الغدد والـ Lingual frenum، ثم اعمل Bimanual Palpation.',
+        bulletsTitle: 'How to Examine',
+        bullets: [
+          { term: 'Sequence', desc: 'Elevate tongue → Use dental light → Inspect floor of mouth, sublingual region & lingual frenum → Perform Bimanual Palpation (one finger intraorally, another hand externally).' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Floor of the Mouth: No visible swelling or abnormality. No tenderness on palpation.',
+        embeddedVideoIds: ['YShG67mWGMc']
+      },
+      {
+        id: 49, partId: 9, partTitle: 'PART 9 — INTRAORAL EXAMINATION',
+        title: 'Palate Examination',
+        arabicExplanation: 'سقف الحلق ينقسم لجزئين: الجزء الأمامي الصلب (Hard Palate) ويُفحص بالمرآة، والجزء الخلفي المرن (Soft Palate) وبتطلب من المريض يقول "Ah" لرؤيته بوضوح.',
+        bulletsTitle: 'Structures',
+        bullets: [
+          { term: 'Hard Palate', desc: 'الجزء الأمامي الصلب – يفحص بالمرآة.' },
+          { term: 'Soft Palate', desc: 'الجزء الخلفي المرن – اطلب من المريض يقول "Ah".' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Palate: Hard and soft palate appear normal. No visible abnormalities.',
+        embeddedVideoIds: ['NEhfeB86rhk']
+      },
+      {
+        id: 50, partId: 9, partTitle: 'PART 9 — INTRAORAL EXAMINATION',
+        title: 'Intraoral Examination FAQ',
+        arabicExplanation: 'أهم 5 أسئلة بتتكرر في لجان الـ OSCE على الفحص الداخلي للأنسجة الرخوة:',
+        faqList: [
+          { q: 'Q1. Why use Mouth Mirror?', a: 'For indirect vision, tissue retraction and visualization.' },
+          { q: 'Q2. Why use Gauze?', a: 'To gently hold and retract the tongue for examination.' },
+          { q: 'Q3. Why examine lateral borders of the tongue?', a: 'To complete examination of the tongue surfaces, including important lateral areas.' },
+          { q: 'Q4. What is Bimanual Palpation?', a: 'Using one finger intraorally and another hand externally to examine tissues between them.' },
+          { q: 'Q5. What should you document?', a: 'Site, colour, surface, symmetry, swelling and tenderness when assessed.' }
+        ]
+      },
+
+      // PART 10
+      {
+        id: 51, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Teeth: Number (Interactive FDI Chart)',
+        arabicExplanation: 'أول خطوة في فحص الأسنان هي عدّ الأسنان الموجودة وتحديد أي أسنان مفقودة أو مخلوعة أو مطمورة أو زائدة باستخدام ترقيم FDI العالمي. اضغط على أي سن في المخطط التفاعلي لتغيير حالته وتوليد التوثيق تلقائياً:',
+        bulletsTitle: 'Identify & FDI Notation Table',
+        bullets: [
+          { term: 'Identify', desc: 'Missing teeth, Extracted teeth, Unerupted teeth, Impacted teeth, Supernumerary teeth, Retained primary teeth.' },
+          { term: 'FDI Notation', desc: 'Upper Right: 11–18 | Upper Left: 21–28 | Lower Right: 41–48 | Lower Left: 31–38' }
+        ],
+        widget: 'fdiChart',
+        normalExampleTitle: 'Examples – What to Write in Chart',
+        normalExample: `Number: Permanent dentition present. Tooth 36 is missing.\nTooth 36: Previously extracted.`
+      },
+      {
+        id: 52, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Teeth: Size',
+        arabicExplanation: 'افحص حجم الأسنان وملاءمتها لحجم الفك والأسنان المجاورة، ولاحظ لو في أسنان أصغر من الطبيعي (Microdontia) أو أكبر من الطبيعي (Macrodontia).',
+        bulletsTitle: 'Clinical Terms',
+        bullets: [
+          { term: 'Microdontia', desc: 'أصغر من الطبيعي.' },
+          { term: 'Macrodontia', desc: 'أكبر من الطبيعي.' }
+        ],
+        normalExampleTitle: 'Normal Example – What to Write',
+        normalExample: 'Size: Teeth appear within normal size range.',
+        abnormalExampleTitle: 'Abnormal Example',
+        abnormalExample: 'Size: Localized microdontia involving tooth 12.'
+      },
+      {
+        id: 53, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Teeth: Shape',
+        arabicExplanation: 'لاحظ أي اختلافات شكلية أو تطورية في تاج السن زي الـ Peg-shaped lateral incisor أو الالتحام (Fusion) أو الانقسام (Gemination).',
+        bulletsTitle: 'Common Examples',
+        bullets: [
+          { term: 'Morphology Variations', desc: 'Peg-shaped lateral incisor, Fusion, Gemination, Developmental variations.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Shape: Peg-shaped morphology of tooth 12.'
+      },
+      {
+        id: 54, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Erosion',
+        arabicExplanation: 'فقدان Tooth Structure بسبب تأثير أحماض غير بكتيرية (Acidic beverages, Gastric reflux, Recurrent vomiting).',
+        bulletsTitle: 'Clinical Signs',
+        bullets: [
+          { term: 'Signs', desc: 'Smooth surfaces, Loss of normal surface anatomy, Shallow concavities, Cupping (especially palatal surfaces of upper anterior teeth).' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Erosion: Smooth surface loss noted on the palatal surfaces of maxillary anterior teeth.'
+      },
+      {
+        id: 55, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Abrasion',
+        arabicExplanation: 'فقدان Tooth Structure نتيجة احتكاك ميكانيكي بعامل خارجي (Excessive brushing force, Hard-bristled toothbrush, Improper brushing habits).',
+        bulletsTitle: 'Clinical Signs',
+        bullets: [
+          { term: 'Signs', desc: 'Cervical notching, Localized surface loss near gingival margin.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Abrasion: Localized cervical tooth surface loss noted on tooth 13.'
+      },
+      {
+        id: 56, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Attrition & Tooth Wear Comparison',
+        arabicExplanation: 'فقدان Tooth Structure نتيجة الاحتكاك المباشر بين الأسنان وبعضها (Flattened incisal edges, Matching occlusal wear facets).',
+        widget: 'toothWearTable',
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Attrition: Generalized occlusal wear facets noted on posterior teeth.'
+      },
+      {
+        id: 57, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Fluorosis',
+        arabicExplanation: 'تغير في الـ Enamel أثناء مرحلة تكوين الأسنان بسبب التعرض الزائد للفلورايد (White lines, White patches, Diffuse opacities, Brown discoloration, Pitting).',
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Fluorosis: Diffuse white opacities noted on multiple enamel surfaces.'
+      },
+      {
+        id: 58, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Discoloration',
+        arabicExplanation: 'ينقسم تغير لون الأسنان إلى خارجي وداخلي:',
+        bulletsTitle: 'Types of Discoloration',
+        bullets: [
+          { term: 'Extrinsic Discoloration', desc: 'خارجي: قهوة، شاي، تدخين.' },
+          { term: 'Intrinsic Discoloration', desc: 'داخلي: Trauma, Previous RCT, Medications.' }
+        ],
+        normalExampleTitle: 'Example – What to Write in Chart',
+        normalExample: 'Discoloration: Localized grey discoloration noted on tooth 21.'
+      },
+      {
+        id: 59, partId: 10, partTitle: 'PART 10 — TEETH EXAMINATION',
+        title: 'Complete Teeth Examination Example',
+        arabicExplanation: 'نموذج توثيق متكامل وجاهز للنسخ لجميع بنود فحص الأسنان الثمانية في الشيت الإكلينيكي:',
+        normalExampleTitle: 'Full Block Example – What to Write in Chart',
+        normalExample: `TEETH:\nNumber: Permanent dentition present. Tooth 36 is missing.\nSize: Within normal size range.\nShape: Peg-shaped morphology of tooth 12.\nErosion: No obvious signs detected.\nAbrasion: Localized cervical wear noted on tooth 13.\nAttrition: Wear facets noted on anterior teeth.\nFluorosis: No obvious fluorotic changes.\nDiscoloration: Localized grey discoloration of tooth 21.`
+      },
+
+      // PART 11
+      {
+        id: 60, partId: 11, partTitle: 'PART 11 — FINAL PRACTICAL REVISION',
+        title: 'Complete Chart Checklist',
+        arabicExplanation: 'قائمة مراجعة تفاعلية من 3 أقسام لمراجعة الشيت بالكامل قبل التسليم أو امتحان الـ OSCE مع عداد تقدم حي:',
+        widget: 'revisionChecklist'
+      },
+      {
+        id: 61, partId: 11, partTitle: 'PART 11 — FINAL PRACTICAL REVISION',
+        title: 'Documentation Rules (The 7 Golden Rules)',
+        arabicExplanation: 'القواعد الذهبية السبعة للتوثيق الطبي السليم في الشيت الإكلينيكي:',
+        goldenRuleTitle: 'The 7 Golden Rules',
+        goldenRules: [
+          '1. Never invent findings.',
+          '2. Never confuse Chief Complaint with Diagnosis.',
+          '3. Distinguish patient-reported from clinically observed findings.',
+          '4. Record tooth numbers whenever possible.',
+          '5. Describe abnormal findings objectively.',
+          '6. Never document an examination you did not perform.',
+          '7. If you cannot assess something, document that it was not assessed.'
+        ]
+      },
+      {
+        id: 62, partId: 11, partTitle: 'PART 11 — FINAL PRACTICAL REVISION',
+        title: 'Clinical Examination Video Library (Direct YouTube Links)',
+        arabicExplanation: 'جميع فيديوهات الفحص الإكلينيكي العملية في مكان واحد: اضغط على أي فيديو لتشغيله مباشرة داخل الموقع أو افتح رابط اليوتيوب الأصلي:',
+        widget: 'videoLibrary'
+      }
+    ];
+
+    // -----------------------------------------------------------------------
+    // D. APPLICATION STATE
+    // -----------------------------------------------------------------------
+    const state = {
+      currentStepId: 1,
+      visitedSteps: new Set([1]),
+      expandedParts: new Set([1]),
+      darkMode: false,
+      // Interactive Widget States
+      patientForm: {
+        name: 'Ahmed Mohamed Ali',
+        id: '2026/125',
+        sex: 'Male',
+        age: '22',
+        dob: '15/03/2004',
+        address: 'El-Arish, North Sinai',
+        nationality: 'Egyptian',
+        occupation: 'Student',
+        phone: '01XXXXXXXXX'
+      },
+      painScore: 5,
+      fdiMode: 'Missing',
+      fdiStatuses: { 36: 'Missing' },
+      checklistTab: 'sec1',
+      checklistChecked: {}
+    };
+
+    // -----------------------------------------------------------------------
+    // E. UTILITY HELPERS
+    // -----------------------------------------------------------------------
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function copyTextToClipboard(text, btnElement, originalLabel = 'Copy Chart Text') {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+      if (btnElement) {
+        btnElement.innerHTML = `
+          <svg class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+          </svg>
+          <span>Copied!</span>`;
+        setTimeout(() => {
+          btnElement.innerHTML = `
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span>${originalLabel}</span>`;
+        }, 1800);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }
+
+    function buildCopyCardHTML(title, text, variant = 'emerald', uniqueId = 'copyCard') {
+      const isRose = variant === 'rose';
+      const wrapperClass = isRose
+        ? 'bg-[#FFF1F2] dark:bg-rose-950/35 border-rose-200 dark:border-rose-800/70 text-rose-950 dark:text-rose-100'
+        : 'bg-[#ECFDF5] dark:bg-emerald-950/35 border-emerald-200 dark:border-emerald-800/70 text-emerald-950 dark:text-emerald-100';
+      const titleClass = isRose
+        ? 'text-rose-800 dark:text-rose-300'
+        : 'text-emerald-800 dark:text-emerald-300';
+      const btnClass = isRose
+        ? 'bg-white dark:bg-rose-900/70 hover:bg-rose-100 dark:hover:bg-rose-800 text-rose-800 dark:text-rose-100 border-rose-200 dark:border-rose-700'
+        : 'bg-white dark:bg-emerald-900/70 hover:bg-emerald-100 dark:hover:bg-emerald-800 text-emerald-800 dark:text-emerald-100 border-emerald-200 dark:border-emerald-700';
+
+      return `
+        <div dir="ltr" class="rounded-xl border p-4 sm:p-5 transition-all shadow-sm ${wrapperClass}">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2">
+              <svg class="w-4 h-4 ${isRose ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600 dark:text-emerald-400'} shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              <span class="text-xs sm:text-sm font-bold uppercase tracking-wider en-text ${titleClass}">${escapeHTML(title)}</span>
+            </div>
+            <button type="button" data-copy-target="${uniqueId}"
+              class="copy-action-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold border transition-all active:scale-95 ${btnClass}">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span>Copy Chart Text</span>
+            </button>
+          </div>
+          <pre id="${uniqueId}" class="font-mono text-xs sm:text-sm whitespace-pre-wrap leading-relaxed rounded-lg p-3.5 border border-black/5 dark:border-slate-800 bg-white/90 dark:bg-slate-900/80 text-slate-900 dark:text-slate-100">${escapeHTML(text)}</pre>
+        </div>
+      `;
+    }
+
+    // -----------------------------------------------------------------------
+    // F. IN-APP YOUTUBE MODAL CONTROLS
+    // -----------------------------------------------------------------------
+    function openVideoModal(videoId) {
+      const vid = VIDEO_LIBRARY.find(v => v.id === videoId);
+      if (!vid) return;
+      const modal = document.getElementById('videoModal');
+      const iframe = document.getElementById('youtubePlayerIframe');
+      document.getElementById('modalVideoCategory').textContent = vid.category;
+      document.getElementById('modalVideoTitle').textContent = vid.title;
+      document.getElementById('modalYoutubeExternalLink').href = vid.url;
+      iframe.src = `https://www.youtube.com/embed/${vid.id}?autoplay=1&rel=0`;
+      modal.classList.remove('hidden');
+    }
+
+    function closeVideoModal() {
+      const modal = document.getElementById('videoModal');
+      const iframe = document.getElementById('youtubePlayerIframe');
+      iframe.src = '';
+      modal.classList.add('hidden');
+    }
+
+    function buildVideoCardsHTML(videoIds = null) {
+      const list = videoIds ? VIDEO_LIBRARY.filter(v => videoIds.includes(v.id)) : VIDEO_LIBRARY;
+      return `
+        <div dir="ltr" class="space-y-3 pt-2">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-[#0D9488]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <h3 class="font-bold text-sm sm:text-base uppercase tracking-wide en-text text-[#0D2140] dark:text-teal-300">
+              Practical Clinical Examination Videos (In-App Player)
+            </h3>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            ${list.map(vid => `
+              <div class="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/80 overflow-hidden flex flex-col justify-between transition hover:shadow-md">
+                <div>
+                  <div data-play-video="${vid.id}" class="play-video-trigger relative aspect-video bg-slate-900 cursor-pointer group overflow-hidden">
+                    <img src="https://img.youtube.com/vi/${vid.id}/hqdefault.jpg" alt="${escapeHTML(vid.title)}"
+                      class="w-full h-full object-cover opacity-90 group-hover:scale-105 transition duration-300" loading="lazy" />
+                    <div class="absolute inset-0 bg-black/35 group-hover:bg-black/20 transition flex items-center justify-center">
+                      <div class="w-12 h-12 rounded-full bg-[#0D9488] text-white flex items-center justify-center shadow-lg group-hover:scale-110 transition">
+                        <svg class="w-5 h-5 fill-current ml-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                      </div>
+                    </div>
+                    <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-md bg-[#0D2140]/90 text-white text-[11px] font-semibold">
+                      ${escapeHTML(vid.category)}
+                    </span>
+                  </div>
+                  <div class="p-4">
+                    <h4 class="font-bold text-sm leading-snug en-text">${escapeHTML(vid.title)}</h4>
+                  </div>
+                </div>
+                <div class="px-4 pb-4 pt-1 flex items-center gap-2">
+                  <button type="button" data-play-video="${vid.id}"
+                    class="play-video-trigger flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-[#0D9488] hover:bg-teal-700 text-white text-xs font-bold transition">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span>Play Video Here</span>
+                  </button>
+                  <a href="${vid.url}" target="_blank" rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-bold transition">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                    <span>YouTube</span>
+                  </a>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -----------------------------------------------------------------------
+    // G. INTERACTIVE WIDGET BUILDERS
+    // -----------------------------------------------------------------------
+    function getPatientBuilderText() {
+      const f = state.patientForm;
+      return `Name: ${f.name || '__________________'}\nID: ${f.id || '__________________'}\nSex: ${f.sex}\nAge: ${f.age ? f.age + ' years' : '__________________'}\nDate of Birth: ${f.dob || 'DD/MM/YYYY'}\nAddress: ${f.address || '__________________'}\nNationality: ${f.nationality || '__________________'}\nOccupation: ${f.occupation || '__________________'}\nPhone: ${f.phone || '01XXXXXXXXX'}`;
+    }
+
+    function buildPatientBuilderHTML() {
+      const f = state.patientForm;
+      const inputCls = 'patient-builder-input w-full rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[#0D9488] transition';
+      return `
+        <div dir="ltr" class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 p-5 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-base en-text text-[#0D2140] dark:text-teal-300">Interactive Live Patient Info Builder</h3>
+            <button type="button" id="resetPatientBuilderBtn"
+              class="inline-flex items-center gap-1.5 text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 hover:bg-slate-200/50 dark:hover:bg-slate-700 transition">
+              Reset Example
+            </button>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+            <div><label class="block text-xs font-semibold mb-1 opacity-80">Full Name</label><input type="text" data-field="name" value="${escapeHTML(f.name)}" class="${inputCls}" /></div>
+            <div><label class="block text-xs font-semibold mb-1 opacity-80">Clinic ID</label><input type="text" data-field="id" value="${escapeHTML(f.id)}" class="${inputCls}" /></div>
+            <div>
+              <label class="block text-xs font-semibold mb-1 opacity-80">Sex</label>
+              <select data-field="sex" class="${inputCls}">
+                <option value="Male" ${f.sex === 'Male' ? 'selected' : ''}>Male</option>
+                <option value="Female" ${f.sex === 'Female' ? 'selected' : ''}>Female</option>
+              </select>
+            </div>
+            <div><label class="block text-xs font-semibold mb-1 opacity-80">Age (Years)</label><input type="text" data-field="age" value="${escapeHTML(f.age)}" class="${inputCls}" /></div>
+            <div><label class="block text-xs font-semibold mb-1 opacity-80">Date of Birth (DD/MM/YYYY)</label><input type="text" data-field="dob" value="${escapeHTML(f.dob)}" class="${inputCls}" /></div>
+            <div><label class="block text-xs font-semibold mb-1 opacity-80">Address</label><input type="text" data-field="address" value="${escapeHTML(f.address)}" class="${inputCls}" /></div>
+            <div><label class="block text-xs font-semibold mb-1 opacity-80">Nationality</label><input type="text" data-field="nationality" value="${escapeHTML(f.nationality)}" class="${inputCls}" /></div>
+            <div><label class="block text-xs font-semibold mb-1 opacity-80">Occupation</label><input type="text" data-field="occupation" value="${escapeHTML(f.occupation)}" class="${inputCls}" /></div>
+            <div><label class="block text-xs font-semibold mb-1 opacity-80">Phone</label><input type="text" data-field="phone" value="${escapeHTML(f.phone)}" class="${inputCls}" /></div>
+          </div>
+          ${buildCopyCardHTML('Generated Patient Information — Ready to Copy', getPatientBuilderText(), 'emerald', 'generatedPatientOutput')}
+        </div>
+      `;
+    }
+
+    function buildCCTranslationTableHTML() {
+      const rows = [
+        { ar: 'اللثة بتنزل دم', en: 'Bleeding gums during brushing' },
+        { ar: 'الأسنان بتوجعني', en: 'Toothache' },
+        { ar: 'اللثة وارمة', en: 'Gingival swelling' },
+        { ar: 'الأسنان بتتحرك', en: 'Tooth mobility' },
+        { ar: 'ريحة الفم وحشة', en: 'Bad breath' },
+        { ar: 'اللثة بتوجعني', en: 'Gingival pain' }
+      ];
+      return `
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 overflow-hidden">
+          <div dir="ltr" class="px-5 py-3.5 bg-[#0D2140] text-white font-bold text-xs sm:text-sm flex items-center justify-between">
+            <span>Egyptian Arabic Patient Statement → Clinical English Chart Term</span>
+            <span class="font-normal opacity-80">One-Click Copy</span>
+          </div>
+          <div class="divide-y divide-slate-200 dark:divide-slate-700">
+            ${rows.map((r, i) => `
+              <div class="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 hover:bg-slate-50 dark:hover:bg-slate-800/90 transition">
+                <div dir="rtl" class="text-base font-bold text-[#0D9488] dark:text-teal-400 ar-text">"${r.ar}"</div>
+                <div dir="ltr" class="flex items-center justify-between sm:justify-end gap-3 flex-1">
+                  <span class="font-mono text-xs sm:text-sm font-semibold px-3 py-1 rounded-lg bg-[#ECFDF5] text-emerald-900 dark:bg-emerald-950/60 dark:text-emerald-200 border border-emerald-200 dark:border-emerald-800">
+                    ${r.en}
+                  </span>
+                  <button type="button" data-cc-sentence="The patient complains of ${r.en.toLowerCase()}."
+                    class="cc-copy-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#0D9488] hover:bg-teal-700 text-white transition active:scale-95 shrink-0">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                    </svg>
+                    <span>Copy</span>
+                  </button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function buildSevenElementsGridHTML() {
+      const elements = [
+        { num: 1, title: 'Onset', ar: 'بداية المشكلة (فجأة أم بالتدريج)', step: 6 },
+        { num: 2, title: 'Duration', ar: 'المدة الزمنية للمشكلة', step: 7 },
+        { num: 3, title: 'Course', ar: 'تطور الحالة مع الوقت', step: 8 },
+        { num: 4, title: 'Severity', ar: 'شدة الأعراض / مقياس الألم', step: 9 },
+        { num: 5, title: 'Nature', ar: 'وصف طبيعة الألم أو الشكوى', step: 10 },
+        { num: 6, title: 'Predisposing factors', ar: 'العوامل المسببة أو المساعدة', step: 11 },
+        { num: 7, title: 'Relieving factors', ar: 'العوامل المخففة للأعراض', step: 12 }
+      ];
+      return `
+        <div dir="ltr" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+          ${elements.map(el => `
+            <button type="button" data-jump-step="${el.step}"
+              class="jump-step-btn text-left p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/70 hover:border-[#0D9488] hover:shadow-md transition-all group">
+              <div class="flex items-center justify-between mb-2">
+                <span class="w-7 h-7 rounded-full bg-[#0D2140] text-white text-xs font-bold flex items-center justify-center group-hover:bg-[#0D9488] transition">
+                  ${el.num}
+                </span>
+                <span class="text-xs font-semibold text-[#0D9488]">Step ${el.step} →</span>
+              </div>
+              <div class="font-bold text-base mb-1 en-text">${el.title}</div>
+              <div dir="rtl" class="text-xs opacity-80 ar-text">${el.ar}</div>
+            </button>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function getPainSeverityMeta(val) {
+      if (val === 0) return { label: 'No pain', emoji: '😊', badge: 'bg-emerald-600 text-white', text: 'Severity: No pain (0/10).' };
+      if (val <= 3) return { label: 'Mild pain', emoji: '🙂', badge: 'bg-teal-600 text-white', text: `Severity: Mild pain (${val}/10).` };
+      if (val <= 6) return { label: 'Moderate pain', emoji: '😐', badge: 'bg-amber-500 text-white', text: `Severity: Moderate pain (${val}/10).` };
+      return { label: 'Severe pain', emoji: '😣', badge: 'bg-rose-600 text-white', text: `Severity: Severe pain (${val}/10).` };
+    }
+
+    function buildPainScaleSliderHTML() {
+      const meta = getPainSeverityMeta(state.painScore);
+      return `
+        <div dir="ltr" class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 p-5 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <span class="font-bold text-base en-text text-[#0D2140] dark:text-teal-300">Interactive Numerical Pain Scale (0–10)</span>
+            <span id="painBadge" class="px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1.5 ${meta.badge}">
+              <span class="text-base">${meta.emoji}</span> ${meta.label} (${state.painScore}/10)
+            </span>
+          </div>
+          <div class="space-y-2">
+            <input id="painSliderInput" type="range" min="0" max="10" value="${state.painScore}" class="w-full" />
+            <div class="flex justify-between text-xs font-mono opacity-80 px-1">
+              ${[0,1,2,3,4,5,6,7,8,9,10].map(n => `
+                <button type="button" data-pain-val="${n}" class="pain-num-btn w-6 h-6 rounded-full flex items-center justify-center transition ${state.painScore === n ? 'bg-[#0D9488] text-white font-bold' : 'hover:bg-slate-200 dark:hover:bg-slate-700'}">${n}</button>
+              `).join('')}
+            </div>
+          </div>
+          ${buildCopyCardHTML('Live Generated Severity Documentation', meta.text, 'emerald', 'painGeneratedOutput')}
+        </div>
+      `;
+    }
+
+    function getFDIReportText() {
+      const entries = Object.entries(state.fdiStatuses).sort((a, b) => Number(a[0]) - Number(b[0]));
+      if (entries.length === 0) {
+        return 'Number: Full permanent dentition present (32 teeth). No missing, extracted, or impacted teeth.';
+      }
+      const missing = entries.filter(([, s]) => s === 'Missing').map(([t]) => t);
+      const extracted = entries.filter(([, s]) => s === 'Extracted').map(([t]) => t);
+      const impacted = entries.filter(([, s]) => s === 'Impacted').map(([t]) => t);
+      const lines = ['Number: Permanent dentition present with the following findings:'];
+      if (missing.length) lines.push(`- Missing teeth: ${missing.join(', ')}.`);
+      if (extracted.length) lines.push(`- Previously extracted teeth: ${extracted.join(', ')}.`);
+      if (impacted.length) lines.push(`- Impacted / unerupted teeth: ${impacted.join(', ')}.`);
+      return lines.join('\n');
+    }
+
+    function buildFDIChartHTML() {
+      const upperRight = [18,17,16,15,14,13,12,11];
+      const upperLeft = [21,22,23,24,25,26,27,28];
+      const lowerRight = [48,47,46,45,44,43,42,41];
+      const lowerLeft = [31,32,33,34,35,36,37,38];
+      const modes = ['Present', 'Missing', 'Extracted', 'Impacted'];
+
+      const renderQuad = (arr) => `
+        <div class="grid grid-cols-8 gap-1 sm:gap-1.5">
+          ${arr.map(t => {
+            const st = state.fdiStatuses[t] || 'Present';
+            let cls = 'bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-200 border-slate-300 dark:border-slate-600 hover:border-[#0D9488]';
+            if (st === 'Missing') cls = 'bg-rose-600 text-white border-rose-700';
+            if (st === 'Extracted') cls = 'bg-amber-600 text-white border-amber-700';
+            if (st === 'Impacted') cls = 'bg-indigo-600 text-white border-indigo-700';
+            return `
+              <button type="button" data-fdi-tooth="${t}"
+                class="fdi-tooth-btn flex flex-col items-center justify-center py-2 px-1 rounded-lg border text-xs font-bold transition-all active:scale-95 ${cls}">
+                <span>${t}</span>
+                <span class="text-[9px] font-normal mt-0.5">${st === 'Present' ? '✓' : st.slice(0,4)}</span>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      `;
+
+      return `
+        <div dir="ltr" class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 p-4 sm:p-5 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-bold text-base en-text text-[#0D2140] dark:text-teal-300">Interactive FDI Permanent Dentition Chart</h3>
+              <p class="text-xs opacity-75">Choose a status brush below, then click any tooth to toggle it:</p>
+            </div>
+            <button type="button" id="clearFdiBtn"
+              class="text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 hover:bg-slate-200/50 dark:hover:bg-slate-700 transition">
+              Reset All Present
+            </button>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            ${modes.map(m => `
+              <button type="button" data-fdi-mode="${m}"
+                class="fdi-mode-btn px-3 py-1.5 rounded-lg text-xs font-bold border transition ${state.fdiMode === m ? 'bg-[#0D9488] text-white border-[#0D9488]' : 'bg-white dark:bg-slate-800 border-slate-300 dark:border-slate-700'}">
+                Mark as: ${m}
+              </button>
+            `).join('')}
+          </div>
+          <div class="overflow-x-auto pb-1">
+            <div class="min-w-[540px] space-y-3">
+              <div>
+                <div class="flex justify-between text-[11px] font-bold uppercase opacity-70 mb-1.5">
+                  <span>Upper Right (18–11)</span><span>Upper Left (21–28)</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3 pb-3 border-b-2 border-dashed border-[#0D9488]/40">
+                  ${renderQuad(upperRight)}
+                  ${renderQuad(upperLeft)}
+                </div>
+              </div>
+              <div>
+                <div class="grid grid-cols-2 gap-3 pt-1">
+                  ${renderQuad(lowerRight)}
+                  ${renderQuad(lowerLeft)}
+                </div>
+                <div class="flex justify-between text-[11px] font-bold uppercase opacity-70 mt-1.5">
+                  <span>Lower Right (48–41)</span><span>Lower Left (31–38)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          ${buildCopyCardHTML('Live Generated Teeth Number Documentation', getFDIReportText(), 'emerald', 'fdiGeneratedOutput')}
+        </div>
+      `;
+    }
+
+    function buildToothWearTableHTML() {
+      const rows = [
+        { type: 'Attrition', mech: 'Tooth-to-tooth wear', cause: 'Mastication, Bruxism / Clenching', sign: 'Flattened incisal edges, matching occlusal wear facets' },
+        { type: 'Abrasion', mech: 'Mechanical wear by external agents', cause: 'Excessive brushing force, hard-bristled toothbrush', sign: 'Cervical notching near gingival margin' },
+        { type: 'Erosion', mech: 'Chemical loss due to non-bacterial acids', cause: 'Acidic beverages, gastric reflux, recurrent vomiting', sign: 'Smooth surfaces, shallow concavities, palatal cupping' }
+      ];
+      return `
+        <div dir="ltr" class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 overflow-x-auto">
+          <table class="w-full text-left border-collapse min-w-[540px]">
+            <thead>
+              <tr class="bg-[#0D2140] text-white">
+                <th class="p-3.5 text-xs font-bold uppercase">Condition</th>
+                <th class="p-3.5 text-xs font-bold uppercase">Mechanism</th>
+                <th class="p-3.5 text-xs font-bold uppercase">Common Etiology</th>
+                <th class="p-3.5 text-xs font-bold uppercase">Clinical Signs</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-700 text-xs sm:text-sm">
+              ${rows.map(r => `
+                <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/90">
+                  <td class="p-3.5 font-bold text-[#0D9488] dark:text-teal-400">${r.type}</td>
+                  <td class="p-3.5 font-semibold">${r.mech}</td>
+                  <td class="p-3.5 opacity-85">${r.cause}</td>
+                  <td class="p-3.5 opacity-85">${r.sign}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function buildRevisionChecklistHTML() {
+      const sections = [
+        {
+          id: 'sec1',
+          title: '1. Patient Information & History',
+          items: [
+            'Verified all 9 Patient Information fields (Name, Clinic ID, Sex, Age, DOB, Address, Nationality, Occupation, Phone)',
+            'Completed Parent / Guardian Information (if minor or required by clinic policy)',
+            'Recorded Chief Complaint in patient’s symptoms without writing a Diagnosis',
+            'Documented all 7 elements of History of Chief Complaint (Onset, Duration, Course, Severity, Nature, Predisposing & Relieving factors)',
+            'Screened Medical History (physician care, medications with dose/frequency/route, current medical problems, surgeries & allergies)'
+          ]
+        },
+        {
+          id: 'sec2',
+          title: '2. Other History',
+          items: [
+            'Recorded Tobacco / Smoking status (current use, frequency, or cessation duration)',
+            'Documented Pregnancy & Nursing history (for female patients of childbearing age)',
+            'Completed Dental History (last visit, previous treatments with FDI numbers, previous complications)',
+            'Screened Oral Habits (thumb sucking, tongue thrusting, mouth breathing, clenching, bruxism, lip/cheek/pen biting)',
+            'Assessed Oral Hygiene practices (toothbrush frequency, duration, type, age, brushing technique, floss/interdental aids)'
+          ]
+        },
+        {
+          id: 'sec3',
+          title: '3. Extraoral, Intraoral & Teeth Examination',
+          items: [
+            'Examined Head & Face and Neck for symmetry, swelling, scars, and movement',
+            'Palpated all Cervical & Facial Lymph Node chains systematically and compared bilaterally',
+            'Examined Parotid, Submandibular & Sublingual Salivary Glands (including bimanual palpation when indicated)',
+            'Assessed TMJ movements (opening/closing, deviation vs deflection) and joint sounds (clicking vs crepitus)',
+            'Palpated Muscles of Mastication (Masseter & Temporalis bilaterally)',
+            'Inspected & palpated all Intraoral Soft Tissues (Buccal/Labial mucosa, Tongue dorsal/ventral/lateral borders, Floor of mouth, Hard & Soft palate)',
+            'Completed all 8 Teeth Examination parameters (Number via FDI, Size, Shape, Erosion, Abrasion, Attrition, Fluorosis, Discoloration)'
+          ]
+        }
+      ];
+
+      const allKeys = sections.flatMap(s => s.items.map((_, i) => `${s.id}-${i}`));
+      const doneCount = allKeys.filter(k => state.checklistChecked[k]).length;
+      const pct = Math.round((doneCount / allKeys.length) * 100);
+      const activeSec = sections.find(s => s.id === state.checklistTab) || sections[0];
+
+      return `
+        <div dir="ltr" class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/60 p-5 space-y-5">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="font-bold text-base en-text text-[#0D2140] dark:text-teal-300">Revision Progress</span>
+              <div class="flex items-center gap-3">
+                <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-[#0D9488]/15 text-[#0D9488]">
+                  ${doneCount} / ${allKeys.length} Checked (${pct}%)
+                </span>
+                <button type="button" id="resetChecklistBtn" class="text-xs font-semibold opacity-75 hover:opacity-100 underline">
+                  Reset
+                </button>
+              </div>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+              <div class="h-full bg-[#0D9488] transition-all duration-300" style="width: ${pct}%"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
+            ${sections.map(sec => {
+              const sDone = sec.items.filter((_, i) => state.checklistChecked[`${sec.id}-${i}`]).length;
+              const isAct = sec.id === state.checklistTab;
+              return `
+                <button type="button" data-chk-tab="${sec.id}"
+                  class="chk-tab-btn px-3.5 py-2 rounded-xl text-xs font-bold transition flex items-center gap-2 ${isAct ? 'bg-[#0D2140] text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300'}">
+                  <span>${sec.title}</span>
+                  <span class="px-1.5 py-0.5 rounded bg-black/15 text-[10px]">${sDone}/${sec.items.length}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <div class="space-y-2.5">
+            ${activeSec.items.map((item, idx) => {
+              const key = `${activeSec.id}-${idx}`;
+              const checked = !!state.checklistChecked[key];
+              return `
+                <button type="button" data-chk-item="${key}"
+                  class="chk-item-btn w-full text-left p-3.5 rounded-xl border flex items-start gap-3 transition ${checked ? 'bg-[#ECFDF5] dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-800 text-emerald-950 dark:text-emerald-100' : 'bg-slate-50 dark:bg-slate-800/80 border-slate-200 dark:border-slate-700'}">
+                  <span class="mt-0.5 text-base font-bold ${checked ? 'text-[#0D9488]' : 'opacity-40'}">${checked ? '☑' : '☐'}</span>
+                  <span class="text-sm font-medium ${checked ? 'line-through opacity-80' : ''}">${escapeHTML(item)}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // -----------------------------------------------------------------------
+    // H. RENDER SIDEBAR, DROPDOWN & ACTIVE STEP
+    // -----------------------------------------------------------------------
+    function renderSidebar() {
+      const container = document.getElementById('sidebarPartsList');
+      const currentStep = STEPS_DATA.find(s => s.id === state.currentStepId);
+
+      container.innerHTML = CURRICULUM_PARTS.map(part => {
+        const isExpanded = state.expandedParts.has(part.id);
+        const isCurrentPart = currentStep.partId === part.id;
+        const partSteps = STEPS_DATA.filter(s => s.partId === part.id);
+        const viewedCount = partSteps.filter(s => state.visitedSteps.has(s.id)).length;
+
+        return `
+          <div class="rounded-xl border overflow-hidden transition ${isCurrentPart ? 'border-[#0D9488]/60 bg-teal-50/30 dark:bg-slate-800/60' : 'border-slate-200/80 dark:border-slate-800 bg-white dark:bg-slate-900'}">
+            <button type="button" data-toggle-part="${part.id}"
+              class="part-accordion-btn w-full px-3 py-2.5 text-left flex items-center justify-between gap-2 hover:bg-slate-100/70 dark:hover:bg-slate-800 transition">
+              <div class="min-w-0">
+                <div class="text-[11px] font-extrabold tracking-tight text-[#0D2140] dark:text-teal-300 truncate en-text">
+                  ${part.title}
+                </div>
+                <div class="text-[10px] opacity-65 font-medium mt-0.5">
+                  Steps ${part.start}–${part.end} • ${viewedCount}/${partSteps.length} completed
+                </div>
+              </div>
+              <svg class="w-4 h-4 shrink-0 opacity-60 transition-transform ${isExpanded ? 'rotate-180' : ''}" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            ${isExpanded ? `
+              <div class="px-2 pb-2 pt-1 space-y-1 border-t border-slate-100 dark:border-slate-800">
+                ${partSteps.map(step => {
+                  const isActive = step.id === state.currentStepId;
+                  const isVisited = state.visitedSteps.has(step.id);
+                  return `
+                    <button type="button" data-select-step="${step.id}"
+                      class="sidebar-step-btn w-full text-left px-2.5 py-2 rounded-lg text-xs flex items-center justify-between gap-2 transition ${isActive ? 'bg-[#0D9488] text-white font-bold shadow-sm' : 'hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300'}">
+                      <div class="flex items-center gap-2 min-w-0">
+                        <span class="text-[10px] font-mono px-1.5 py-0.5 rounded shrink-0 ${isActive ? 'bg-white/20 text-white' : 'bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-400'}">
+                          ${step.id}
+                        </span>
+                        <span class="truncate en-text">${escapeHTML(step.title)}</span>
+                      </div>
+                      ${isVisited && !isActive ? '<span class="text-[#0D9488] font-bold shrink-0">✓</span>' : ''}
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+
+      // Update Progress Bar
+      const pct = Math.round((state.visitedSteps.size / 62) * 100);
+      document.getElementById('progressText').textContent = `${state.visitedSteps.size} / 62 Steps (${pct}%)`;
+      document.getElementById('progressBarFill').style.width = `${pct}%`;
+    }
+
+    function renderStepContent() {
+      const step = STEPS_DATA.find(s => s.id === state.currentStepId) || STEPS_DATA[0];
+
+      // Update Top Badges & Dropdown
+      document.getElementById('currentPartBadge').textContent = step.partTitle;
+      document.getElementById('currentStepBadge').textContent = `Step ${step.id} of 62`;
+      document.getElementById('stepSelectDropdown').value = String(step.id);
+
+      // Update Prev / Next Buttons
+      document.getElementById('prevStepBtn').disabled = step.id === 1;
+      document.getElementById('nextStepBtn').disabled = step.id === 62;
+
+      let html = `
+        <!-- 100% English Clinical Title -->
+        <header dir="ltr" class="border-b border-slate-200 dark:border-slate-800 pb-4">
+          <div class="text-xs font-bold uppercase tracking-widest text-[#0D9488] mb-1 en-text">
+            Clinical Chart Section • Step ${step.id}
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#0D2140] dark:text-white en-text">
+            ${escapeHTML(step.title)}
+          </h2>
+        </header>
+      `;
+
+      // Egyptian Arabic Explanation
+      if (step.arabicExplanation) {
+        html += `
+          <section dir="rtl" class="rounded-xl p-4 sm:p-5 border-r-4 border-[#0D9488] bg-slate-50 dark:bg-slate-800/70 text-slate-800 dark:text-slate-100">
+            <div class="flex items-center gap-2 mb-2 text-xs font-bold text-[#0D9488] dark:text-teal-400 ar-text">
+              <span>الشرح الإكلينيكي وتطبيق العيادة</span>
+            </div>
+            <p class="text-base sm:text-lg leading-relaxed font-medium ar-text">
+              ${escapeHTML(step.arabicExplanation)}
+            </p>
+          </section>
+        `;
+      }
+
+      // How to Ask Questions
+      if (step.questions && step.questions.length) {
+        html += `
+          <section dir="ltr" class="rounded-xl border border-sky-200 dark:border-sky-800/60 bg-sky-50/70 dark:bg-sky-950/25 text-sky-950 dark:text-sky-100 p-4 sm:p-5 space-y-2.5">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-sky-700 dark:text-sky-300 en-text">
+              How to Ask the Patient (Chairside Questions)
+            </div>
+            <ul class="space-y-1.5">
+              ${step.questions.map(q => `<li class="text-sm sm:text-base font-semibold italic en-text">• ${escapeHTML(q)}</li>`).join('')}
+            </ul>
+            ${step.patientQuote ? `
+              <div class="pt-2 mt-2 border-t border-sky-200/70 dark:border-sky-800/60 text-xs sm:text-sm en-text">
+                <span class="font-bold uppercase text-sky-700 dark:text-sky-300 mr-2">Patient Quote:</span>
+                <span class="font-medium">${escapeHTML(step.patientQuote)}</span>
+              </div>
+            ` : ''}
+          </section>
+        `;
+      }
+
+      // Structured Clinical Bullets
+      if (step.bullets && step.bullets.length) {
+        html += `
+          <section dir="ltr" class="space-y-3">
+            ${step.bulletsTitle ? `<div class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#0D2140] dark:text-teal-300 en-text">${escapeHTML(step.bulletsTitle)}</div>` : ''}
+            <div class="grid grid-cols-1 gap-2.5">
+              ${step.bullets.map(b => `
+                <div class="p-3.5 rounded-xl border border-slate-200/80 dark:border-slate-700/80 bg-slate-50/80 dark:bg-slate-800/50 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+                  <span class="font-bold text-sm text-[#0D2140] dark:text-teal-300 shrink-0 en-text">${escapeHTML(b.term)}</span>
+                  <span dir="auto" class="text-xs sm:text-sm opacity-90 leading-relaxed sm:text-right ar-text">${escapeHTML(b.desc)}</span>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      }
+
+      // Interactive Widgets
+      if (step.widget === 'patientBuilder') html += buildPatientBuilderHTML();
+      if (step.widget === 'ccTranslationTable') html += buildCCTranslationTableHTML();
+      if (step.widget === 'sevenElementsGrid') html += buildSevenElementsGridHTML();
+      if (step.widget === 'painScaleSlider') html += buildPainScaleSliderHTML();
+      if (step.widget === 'fdiChart') html += buildFDIChartHTML();
+      if (step.widget === 'toothWearTable') html += buildToothWearTableHTML();
+      if (step.widget === 'revisionChecklist') html += buildRevisionChecklistHTML();
+      if (step.widget === 'videoLibrary') html += buildVideoCardsHTML(null);
+
+      // Normal Example (Emerald Mint Card)
+      if (step.normalExample) {
+        html += buildCopyCardHTML(
+          step.normalExampleTitle || 'Example – What to Write in Chart',
+          step.normalExample,
+          'emerald',
+          `normalEx-${step.id}`
+        );
+      }
+
+      // Abnormal Example (Clinical Rose Card)
+      if (step.abnormalExample) {
+        html += buildCopyCardHTML(
+          step.abnormalExampleTitle || 'Abnormal Example – What to Write in Chart',
+          step.abnormalExample,
+          'rose',
+          `abnormalEx-${step.id}`
+        );
+      }
+
+      // Golden Rules (Clinical Rose Alert Box)
+      if (step.goldenRules && step.goldenRules.length) {
+        html += `
+          <section class="rounded-xl border border-rose-200 dark:border-rose-800/70 bg-[#FFF1F2] dark:bg-rose-950/35 text-rose-950 dark:text-rose-100 p-4 sm:p-5 space-y-2.5">
+            <div dir="ltr" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-rose-700 dark:text-rose-300 en-text">
+              ${escapeHTML(step.goldenRuleTitle || 'Golden Rules')}
+            </div>
+            <ul class="space-y-1.5">
+              ${step.goldenRules.map(r => `<li dir="auto" class="text-sm sm:text-base font-semibold leading-relaxed ar-text">• ${escapeHTML(r)}</li>`).join('')}
+            </ul>
+          </section>
+        `;
+      }
+
+      // FAQ List
+      if (step.faqList && step.faqList.length) {
+        html += `
+          <section dir="ltr" class="space-y-3">
+            <div class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-[#0D2140] dark:text-teal-300 en-text">
+              Clinical & OSCE Questions (FAQ)
+            </div>
+            <div class="space-y-2.5">
+              ${step.faqList.map(f => `
+                <div class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 p-4 space-y-1.5 en-text">
+                  <div class="font-bold text-sm text-[#0D2140] dark:text-teal-300">${escapeHTML(f.q)}</div>
+                  <div class="text-xs sm:text-sm opacity-90 leading-relaxed">${escapeHTML(f.a)}</div>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      }
+
+      // Step-specific Embedded Videos
+      if (step.embeddedVideoIds && step.embeddedVideoIds.length) {
+        html += buildVideoCardsHTML(step.embeddedVideoIds);
+      }
+
+      const cardEl = document.getElementById('stepContentCard');
+      cardEl.innerHTML = html;
+      attachDynamicCardListeners();
+    }
+
+    function attachDynamicCardListeners() {
+      // Copy Chart Buttons
+      document.querySelectorAll('.copy-action-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-copy-target');
+          const pre = document.getElementById(targetId);
+          if (pre) copyTextToClipboard(pre.textContent, btn, 'Copy Chart Text');
+        });
+      });
+
+      // Play Video Triggers (In-App Modal)
+      document.querySelectorAll('.play-video-trigger').forEach(el => {
+        el.addEventListener('click', () => {
+          const vidId = el.getAttribute('data-play-video');
+          openVideoModal(vidId);
+        });
+      });
+
+      // Step 1: Patient Info Builder Live Inputs
+      document.querySelectorAll('.patient-builder-input').forEach(inp => {
+        inp.addEventListener('input', (e) => {
+          const field = e.target.getAttribute('data-field');
+          state.patientForm[field] = e.target.value;
+          const outPre = document.getElementById('generatedPatientOutput');
+          if (outPre) outPre.textContent = getPatientBuilderText();
+        });
+      });
+
+      const resetPatBtn = document.getElementById('resetPatientBuilderBtn');
+      if (resetPatBtn) {
+        resetPatBtn.addEventListener('click', () => {
+          state.patientForm = {
+            name: 'Ahmed Mohamed Ali', id: '2026/125', sex: 'Male', age: '22',
+            dob: '15/03/2004', address: 'El-Arish, North Sinai',
+            nationality: 'Egyptian', occupation: 'Student', phone: '01XXXXXXXXX'
+          };
+          renderStepContent();
+        });
+      }
+
+      // Step 4: CC Translation Copy Buttons
+      document.querySelectorAll('.cc-copy-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const sentence = btn.getAttribute('data-cc-sentence');
+          copyTextToClipboard(sentence, btn, 'Copy');
+        });
+      });
+
+      // Step 5: 7 Elements Jump Cards
+      document.querySelectorAll('.jump-step-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          goToStep(Number(btn.getAttribute('data-jump-step')));
+        });
+      });
+
+      // Step 9: Pain Scale Slider
+      const painSlider = document.getElementById('painSliderInput');
+      if (painSlider) {
+        painSlider.addEventListener('input', (e) => {
+          state.painScore = Number(e.target.value);
+          renderStepContent();
+        });
+      }
+      document.querySelectorAll('.pain-num-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.painScore = Number(btn.getAttribute('data-pain-val'));
+          renderStepContent();
+        });
+      });
+
+      // Step 51: FDI Chart Controls
+      document.querySelectorAll('.fdi-mode-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.fdiMode = btn.getAttribute('data-fdi-mode');
+          renderStepContent();
+        });
+      });
+      document.querySelectorAll('.fdi-tooth-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const t = Number(btn.getAttribute('data-fdi-tooth'));
+          const cur = state.fdiStatuses[t] || 'Present';
+          if (cur === state.fdiMode || state.fdiMode === 'Present') {
+            delete state.fdiStatuses[t];
+          } else {
+            state.fdiStatuses[t] = state.fdiMode;
+          }
+          renderStepContent();
+        });
+      });
+      const clearFdiBtn = document.getElementById('clearFdiBtn');
+      if (clearFdiBtn) {
+        clearFdiBtn.addEventListener('click', () => {
+          state.fdiStatuses = {};
+          renderStepContent();
+        });
+      }
+
+      // Step 60: Revision Checklist
+      document.querySelectorAll('.chk-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.checklistTab = btn.getAttribute('data-chk-tab');
+          renderStepContent();
+        });
+      });
+      document.querySelectorAll('.chk-item-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-chk-item');
+          state.checklistChecked[key] = !state.checklistChecked[key];
+          renderStepContent();
+        });
+      });
+      const resetChkBtn = document.getElementById('resetChecklistBtn');
+      if (resetChkBtn) {
+        resetChkBtn.addEventListener('click', () => {
+          state.checklistChecked = {};
+          renderStepContent();
+        });
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // I. NAVIGATION & GLOBAL EVENTS
+    // -----------------------------------------------------------------------
+    function goToStep(stepId) {
+      const clamped = Math.max(1, Math.min(62, stepId));
+      state.currentStepId = clamped;
+      state.visitedSteps.add(clamped);
+      const target = STEPS_DATA.find(s => s.id === clamped);
+      if (target) state.expandedParts.add(target.partId);
+
+      // Close mobile drawer & search box
+      document.getElementById('sidebarDrawer').classList.add('-translate-x-full');
+      document.getElementById('mobileBackdrop').classList.add('hidden');
+      document.getElementById('searchResultsBox').classList.add('hidden');
+
+      renderSidebar();
+      renderStepContent();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function initApp() {
+      // Populate Quick Jump Select Dropdown
+      const dropdown = document.getElementById('stepSelectDropdown');
+      dropdown.innerHTML = STEPS_DATA.map(s =>
+        `<option value="${s.id}">Step ${s.id}: ${escapeHTML(s.title)}</option>`
+      ).join('');
+      dropdown.addEventListener('change', (e) => goToStep(Number(e.target.value)));
+
+      // Sidebar Delegation
+      document.getElementById('sidebarPartsList').addEventListener('click', (e) => {
+        const partBtn = e.target.closest('.part-accordion-btn');
+        if (partBtn) {
+          const pId = Number(partBtn.getAttribute('data-toggle-part'));
+          if (state.expandedParts.has(pId)) {
+            state.expandedParts.delete(pId);
+          } else {
+            state.expandedParts.add(pId);
+          }
+          renderSidebar();
+          return;
+        }
+        const stepBtn = e.target.closest('.sidebar-step-btn');
+        if (stepBtn) {
+          goToStep(Number(stepBtn.getAttribute('data-select-step')));
+        }
+      });
+
+      // Prev / Next / Header Buttons
+      document.getElementById('prevStepBtn').addEventListener('click', () => goToStep(state.currentStepId - 1));
+      document.getElementById('nextStepBtn').addEventListener('click', () => goToStep(state.currentStepId + 1));
+      document.getElementById('brandHomeBtn').addEventListener('click', () => goToStep(1));
+      document.getElementById('headerVideoLibBtn').addEventListener('click', () => goToStep(62));
+
+      // Mobile Drawer Toggle
+      const drawer = document.getElementById('sidebarDrawer');
+      const backdrop = document.getElementById('mobileBackdrop');
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        drawer.classList.toggle('-translate-x-full');
+        backdrop.classList.toggle('hidden');
+      });
+      backdrop.addEventListener('click', () => {
+        drawer.classList.add('-translate-x-full');
+        backdrop.classList.add('hidden');
+      });
+
+      // Dark Mode Toggle
+      document.getElementById('darkModeBtn').addEventListener('click', () => {
+        state.darkMode = !state.darkMode;
+        document.documentElement.classList.toggle('dark', state.darkMode);
+        document.getElementById('sunIcon').classList.toggle('hidden', !state.darkMode);
+        document.getElementById('moonIcon').classList.toggle('hidden', state.darkMode);
+      });
+
+      // Instant Search
+      const searchInput = document.getElementById('searchInput');
+      const clearBtn = document.getElementById('clearSearchBtn');
+      const resultsBox = document.getElementById('searchResultsBox');
+
+      searchInput.addEventListener('input', () => {
+        const q = searchInput.value.trim().toLowerCase();
+        clearBtn.classList.toggle('hidden', !q);
+        if (!q) {
+          resultsBox.classList.add('hidden');
+          return;
+        }
+        const matches = STEPS_DATA.filter(s => {
+          return (
+            s.title.toLowerCase().includes(q) ||
+            s.partTitle.toLowerCase().includes(q) ||
+            (s.arabicExplanation && s.arabicExplanation.toLowerCase().includes(q)) ||
+            (s.normalExample && s.normalExample.toLowerCase().includes(q)) ||
+            (s.bullets && s.bullets.some(b => b.term.toLowerCase().includes(q) || b.desc.toLowerCase().includes(q)))
+          );
+        });
+
+        if (matches.length === 0) {
+          resultsBox.innerHTML = `<div class="p-4 text-xs text-center opacity-70">No matching clinical steps found for "${escapeHTML(searchInput.value)}"</div>`;
+        } else {
+          resultsBox.innerHTML = `
+            <div class="px-3.5 py-2 border-b border-slate-200 dark:border-slate-700 text-[11px] font-bold uppercase opacity-70">
+              Matching Clinical Steps (${matches.length})
+            </div>
+            <div class="divide-y divide-slate-100 dark:divide-slate-800">
+              ${matches.map(m => `
+                <button type="button" data-search-step="${m.id}"
+                  class="search-result-item w-full text-left px-3.5 py-2.5 hover:bg-teal-50 dark:hover:bg-slate-800 transition flex items-start justify-between gap-2">
+                  <div>
+                    <div class="text-[10px] font-bold text-[#0D9488] uppercase">${escapeHTML(m.partTitle)}</div>
+                    <div class="text-xs sm:text-sm font-bold en-text">${escapeHTML(m.title)}</div>
+                  </div>
+                  <span class="shrink-0 px-2 py-0.5 rounded bg-[#0D2140] text-white text-[10px] font-bold">Step ${m.id}</span>
+                </button>
+              `).join('')}
+            </div>
+          `;
+        }
+        resultsBox.classList.remove('hidden');
+      });
+
+      resultsBox.addEventListener('click', (e) => {
+        const item = e.target.closest('.search-result-item');
+        if (item) {
+          goToStep(Number(item.getAttribute('data-search-step')));
+        }
+      });
+
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        clearBtn.classList.add('hidden');
+        resultsBox.classList.add('hidden');
+      });
+
+      // Video Modal Events
+      document.getElementById('closeVideoModalBtn').addEventListener('click', closeVideoModal);
+      document.getElementById('videoModal').addEventListener('click', (e) => {
+        if (e.target.id === 'videoModal') closeVideoModal();
+      });
+
+      // Keyboard Shortcuts (ArrowLeft / ArrowRight / Escape)
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeVideoModal();
+          resultsBox.classList.add('hidden');
+          return;
+        }
+        const tag = e.target.tagName.toLowerCase();
+        if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+        if (e.key === 'ArrowRight') goToStep(state.currentStepId + 1);
+        if (e.key === 'ArrowLeft') goToStep(state.currentStepId - 1);
+      });
+
+      // Initial Render
+      renderSidebar();
+      renderStepContent();
+    }
+
+    window.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
